@@ -37,12 +37,12 @@ function load(name) {
   const tpl = raw.match(/<x-dc>([\s\S]*?)<\/x-dc>/)[1];
   const helmet = (tpl.match(/<helmet>([\s\S]*?)<\/helmet>/) || [, ''])[1];
   const css = (helmet.match(/<style>([\s\S]*?)<\/style>/) || [, ''])[1];
-  const body = tpl.replace(/<helmet>[\s\S]*?<\/helmet>/, '');
+  const body = tpl.includes('</helmet>') ? tpl.slice(tpl.indexOf('</helmet>') + 9) : tpl;
   const code = raw.match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/)[1];
   class DCLogic { constructor(props) { this.props = props || {}; this.state = null; } setState() {} }
   const Component = new Function('DCLogic', code + '\nreturn Component;')(DCLogic);
-  const dom = parseDocument(body, { lowerCaseTags: false, lowerCaseAttributeNames: false, decodeEntities: false });
-  cache[name] = { name, css, dom, Component };
+  const dom = parseDocument(body, { withStartIndices: true, withEndIndices: true, lowerCaseTags: false, lowerCaseAttributeNames: false, decodeEntities: false });
+  cache[name] = { name, css, dom, Component, raw, body };
   return cache[name];
 }
 
@@ -112,11 +112,11 @@ function renderNode(node, scope, ctx) {
     }
     v = fill(v, scope, escAttr);
     if (k === 'class') v = v.replace(/\s+/g, ' ').trim();
-    if (k === 'href') v = rewriteHref(v);
-    if (k === 'src' || k === 'style') v = v.replace(/(^|\(')photos\//g, '$1/assets/photos/');
+    if (k === 'href' && !ctx.raw) v = rewriteHref(v);
+    if ((k === 'src' || k === 'style') && !ctx.raw) v = v.replace(/(^|\(')photos\//g, '$1/assets/photos/');
     out += ' ' + k + '="' + v + '"';
   }
-  if (tag === 'img' && !at.fetchpriority) out += ' loading="lazy"';
+  if (tag === 'img' && !at.fetchpriority && !ctx.raw) out += ' loading="lazy"';
   out += '>';
   if (VOID.has(tag.toLowerCase())) return out;
   return out + renderNodes(node.children || [], scope, ctx) + '</' + tag + '>';
@@ -265,6 +265,8 @@ function finish(html) {
   return html;
 }
 
+module.exports = { load, renderNode };
+if (require.main !== module) return;
 /* ---------- run ---------- */
 fs.rmSync(OUT, { recursive: true, force: true });
 let count = 0;

@@ -233,18 +233,40 @@ Call +1 810 584 0286</a>
 <a href="Pricing.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; color: #4F46E5; text-decoration: none">See plans and pricing</a>
 </div>
 <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: clamp(16px, 1.7vw, 24px)">
-<sc-for list="{{ checks }}" as="item" hint-placeholder-count="3">
+
 <li class="ug-card ug-rv" style="display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(28px, 2.3vw, 32px); box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
-<span style="display: block; margin: calc(-1 * clamp(28px, 2.3vw, 32px)) calc(-1 * clamp(28px, 2.3vw, 32px)) 12px; height: 190px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="{{ item.img }}" alt="{{ item.alt }}" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
-<span style="width: 52px; height: 52px; margin-bottom: 12px; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ item.icon }}"></path></svg></span>
-<h3 style="font-size: 22px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em">{{ item.name }}</h3>
-<p style="color: #5B6170">{{ item.line }}</p>
+<span style="display: block; margin: calc(-1 * clamp(28px, 2.3vw, 32px)) calc(-1 * clamp(28px, 2.3vw, 32px)) 12px; height: 190px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/check-pentest.jpg" alt="A security tester working across two laptops" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="width: 52px; height: 52px; margin-bottom: 12px; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM3 9h18M9.5 14.5l1.8 1.8 3.5-3.6"></path></svg></span>
+<h3 style="font-size: 22px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em">Web Penetration Test</h3>
+<p style="color: #5B6170">We safely try to break into your website, apps and APIs the way a hacker would.</p>
 <div style="margin-top: auto; padding-top: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
-<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: #14161F">{{ item.price }}</span>
-<a href="{{ item.href }}" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 16px; font-weight: 600; color: #4F46E5; text-decoration: none">What's included<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: #14161F">$2,500</span>
+<a href="Assessment-Web-Penetration-Test.dc.html" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 16px; font-weight: 600; color: #4F46E5; text-decoration: none">What's included<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </li>
-</sc-for>
+
+<li class="ug-card ug-rv" style="display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(28px, 2.3vw, 32px); box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: calc(-1 * clamp(28px, 2.3vw, 32px)) calc(-1 * clamp(28px, 2.3vw, 32px)) 12px; height: 190px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/check-ransomware.jpg" alt="A padlock on a laptop keyboard" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="width: 52px; height: 52px; margin-bottom: 12px; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11h10a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2zM8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
+<h3 style="font-size: 22px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em">Ransomware &amp; Resiliency Assessment</h3>
+<p style="color: #5B6170">Checks how well you can spot, stop and recover from a ransomware attack.</p>
+<div style="margin-top: auto; padding-top: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: #14161F">$6,500</span>
+<a href="Assessment-Ransomware-Readiness.dc.html" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 16px; font-weight: 600; color: #4F46E5; text-decoration: none">What's included<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</li>
+
+<li class="ug-card ug-rv" style="display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(28px, 2.3vw, 32px); box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: calc(-1 * clamp(28px, 2.3vw, 32px)) calc(-1 * clamp(28px, 2.3vw, 32px)) 12px; height: 190px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/check-tabletop.jpg" alt="A team sitting around a table in a meeting" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="width: 52px; height: 52px; margin-bottom: 12px; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5a3 3 0 1 0 0 6 3 3 0 1 0 0-6zM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5a3 3 0 0 1 0 6M18 14.5c1.8.8 3 2.7 3 5.5"></path></svg></span>
+<h3 style="font-size: 22px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em">Tabletop Exercise</h3>
+<p style="color: #5B6170">A guided practice run of a cyber attack, tailored to your business.</p>
+<div style="margin-top: auto; padding-top: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: #14161F">Custom quote</span>
+<a href="Assessment-Tabletop-Exercise.dc.html" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 16px; font-weight: 600; color: #4F46E5; text-decoration: none">What's included<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</li>
+
 </ul>
 </div>
 </section>
@@ -316,16 +338,61 @@ Call +1 810 584 0286</a>
 </div>
 <div class="ug-rv ug-s1 ug-edge">
 <ul class="ug-track" style="padding: 8px 4px 28px; display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory">
-<sc-for list="{{ industries }}" as="item" hint-placeholder-count="6">
+
 <li style="flex: 0 0 clamp(260px, 28vw, 360px); scroll-snap-align: start; display: flex">
 <a class="ug-card" href="Industries.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 28px; text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
-<span style="display: block; margin: -28px -28px 0; height: 170px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="{{ item.img }}" alt="{{ item.alt }}" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
-<span style="position: relative; width: 48px; height: 48px; margin-top: -24px; margin-bottom: 8px; border: 3px solid #FFFFFF; box-sizing: content-box; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ item.icon }}"></path></svg></span>
-<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">{{ item.name }}</span>
-<span style="color: #5B6170">{{ item.line }}</span>
+<span style="display: block; margin: -28px -28px 0; height: 170px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/legal.jpg" alt="People signing a contract at a table" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="position: relative; width: 48px; height: 48px; margin-top: -24px; margin-bottom: 8px; border: 3px solid #FFFFFF; box-sizing: content-box; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8M5 7h14M5 7l-2.5 6a2.5 2.5 0 0 0 5 0L5 7zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0L19 7z"></path></svg></span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">Legal</span>
+<span style="color: #5B6170">Keep client files private and protected.</span>
 </a>
 </li>
-</sc-for>
+
+<li style="flex: 0 0 clamp(260px, 28vw, 360px); scroll-snap-align: start; display: flex">
+<a class="ug-card" href="Industries.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 28px; text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: -28px -28px 0; height: 170px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/accounting.jpg" alt="A person using a calculator at a desk" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="position: relative; width: 48px; height: 48px; margin-top: -24px; margin-bottom: 8px; border: 3px solid #FFFFFF; box-sizing: content-box; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"></path></svg></span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">Accounting</span>
+<span style="color: #5B6170">Guard financial records, especially in tax season.</span>
+</a>
+</li>
+
+<li style="flex: 0 0 clamp(260px, 28vw, 360px); scroll-snap-align: start; display: flex">
+<a class="ug-card" href="Industries.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 28px; text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: -28px -28px 0; height: 170px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/saas.jpg" alt="Two people working on code at their monitors" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="position: relative; width: 48px; height: 48px; margin-top: -24px; margin-bottom: 8px; border: 3px solid #FFFFFF; box-sizing: content-box; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 6l-3 12"></path></svg></span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">SaaS</span>
+<span style="color: #5B6170">Earn customer trust with solid security.</span>
+</a>
+</li>
+
+<li style="flex: 0 0 clamp(260px, 28vw, 360px); scroll-snap-align: start; display: flex">
+<a class="ug-card" href="Industries.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 28px; text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: -28px -28px 0; height: 170px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/automotive.jpg" alt="A salesperson shaking hands with customers in a car dealership" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="position: relative; width: 48px; height: 48px; margin-top: -24px; margin-bottom: 8px; border: 3px solid #FFFFFF; box-sizing: content-box; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-4l2-5h12l2 5v4M4 12h16M7.5 14.7a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6zM16.5 14.7a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6z"></path></svg></span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">Automotive</span>
+<span style="color: #5B6170">Protect customer finance details and meet federal rules.</span>
+</a>
+</li>
+
+<li style="flex: 0 0 clamp(260px, 28vw, 360px); scroll-snap-align: start; display: flex">
+<a class="ug-card" href="Industries.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 28px; text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: -28px -28px 0; height: 170px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/finance.jpg" alt="An adviser talking with a client at a desk" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="position: relative; width: 48px; height: 48px; margin-top: -24px; margin-bottom: 8px; border: 3px solid #FFFFFF; box-sizing: content-box; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6H3zM6 10v8M10 10v8M14 10v8M18 10v8M4 20h16"></path></svg></span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">Finance &amp; Fintech</span>
+<span style="color: #5B6170">Keep accounts, payments and records safe.</span>
+</a>
+</li>
+
+<li style="flex: 0 0 clamp(260px, 28vw, 360px); scroll-snap-align: start; display: flex">
+<a class="ug-card" href="Industries.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 8px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 28px; text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: -28px -28px 0; height: 170px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/healthcare.jpg" alt="A clinician using a laptop with a stethoscope beside it" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="position: relative; width: 48px; height: 48px; margin-top: -24px; margin-bottom: 8px; border: 3px solid #FFFFFF; box-sizing: content-box; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM12 8.5v7M8.5 12h7"></path></svg></span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">Healthcare &amp; other regulated</span>
+<span style="color: #5B6170">Protect patient records and follow privacy rules.</span>
+</a>
+</li>
+
 </ul>
 </div>
 </div>
@@ -350,16 +417,34 @@ Call +1 810 584 0286</a>
 <a href="Resources.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; color: #4F46E5; text-decoration: none">See all guides</a>
 </div>
 <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: clamp(16px, 1.7vw, 24px)">
-<sc-for list="{{ guides }}" as="item" hint-placeholder-count="3">
+
 <li class="ug-rv" style="display: flex">
-<a class="ug-card" href="{{ item.href }}" style="flex: 1; display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(28px, 2.3vw, 32px); text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
-<span style="display: block; margin: calc(-1 * clamp(28px, 2.3vw, 32px)) calc(-1 * clamp(28px, 2.3vw, 32px)) 8px; height: 180px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="{{ item.img }}" alt="{{ item.alt }}" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
-<span style="align-self: flex-start; padding: 4px 12px; background: #F3F1FF; border-radius: 999px; font-size: 13px; font-weight: 600; color: #4F46E5">{{ item.tag }}</span>
-<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">{{ item.title }}</span>
-<span style="font-size: 16px; line-height: 1.55; color: #5B6170">{{ item.line }}</span>
+<a class="ug-card" href="Article.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(28px, 2.3vw, 32px); text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: calc(-1 * clamp(28px, 2.3vw, 32px)) calc(-1 * clamp(28px, 2.3vw, 32px)) 8px; height: 180px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/guide-backup.jpg" alt="Network equipment with cables connected" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="align-self: flex-start; padding: 4px 12px; background: #F3F1FF; border-radius: 999px; font-size: 13px; font-weight: 600; color: #4F46E5">Backup</span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">Backups made simple: the 3-2-1 rule</span>
+<span style="font-size: 16px; line-height: 1.55; color: #5B6170">Three copies, two kinds of storage, one kept somewhere else.</span>
 </a>
 </li>
-</sc-for>
+
+<li class="ug-rv" style="display: flex">
+<a class="ug-card" href="Resources.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(28px, 2.3vw, 32px); text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: calc(-1 * clamp(28px, 2.3vw, 32px)) calc(-1 * clamp(28px, 2.3vw, 32px)) 8px; height: 180px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/guide-breach.jpg" alt="A red padlock resting on a computer keyboard" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="align-self: flex-start; padding: 4px 12px; background: #F3F1FF; border-radius: 999px; font-size: 13px; font-weight: 600; color: #4F46E5">Ransomware</span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">What to do after a data breach notice</span>
+<span style="font-size: 16px; line-height: 1.55; color: #5B6170">The first five things to do, in order.</span>
+</a>
+</li>
+
+<li class="ug-rv" style="display: flex">
+<a class="ug-card" href="Resources.dc.html" style="flex: 1; display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(28px, 2.3vw, 32px); text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="display: block; margin: calc(-1 * clamp(28px, 2.3vw, 32px)) calc(-1 * clamp(28px, 2.3vw, 32px)) 8px; height: 180px; border-radius: 23px 23px 0 0; overflow: hidden; background: #ECE8F8"><img src="photos/guide-mfa.jpg" alt="A padlock sitting on a laptop keyboard" style="display: block; width: 100%; height: 100%; object-fit: cover"></span>
+<span style="align-self: flex-start; padding: 4px 12px; background: #F3F1FF; border-radius: 999px; font-size: 13px; font-weight: 600; color: #4F46E5">MFA</span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">Are password managers still safe?</span>
+<span style="font-size: 16px; line-height: 1.55; color: #5B6170">Short answer: yes, if you set them up properly.</span>
+</a>
+</li>
+
 </ul>
 </div>
 </section>
