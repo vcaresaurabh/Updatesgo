@@ -207,7 +207,7 @@ function schemaFor(p) {
   const out = [];
   files.filter((f) => fs.existsSync(f)).forEach((f) => {
     // a file may hold several JSON-LD documents one after another
-    const txt = slash(read(f)); let depth = 0; let start = -1; let inStr = false;
+    const txt = slash(read(f)).replace('/[LOGO FILE].png', '/assets/logo.png').replace('/[OG IMAGE 1200x630].png', '/assets/og.png'); let depth = 0; let start = -1; let inStr = false;
     for (let i = 0; i < txt.length; i += 1) {
       const ch = txt[i];
       if (inStr) { if (ch === '\\') i += 1; else if (ch === '"') inStr = false; continue; }
