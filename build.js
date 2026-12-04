@@ -116,6 +116,7 @@ function renderNode(node, scope, ctx) {
     if (k === 'src' || k === 'style') v = v.replace(/(^|\(')photos\//g, '$1/assets/photos/');
     out += ' ' + k + '="' + v + '"';
   }
+  if (tag === 'img' && !at.fetchpriority) out += ' loading="lazy"';
   out += '>';
   if (VOID.has(tag.toLowerCase())) return out;
   return out + renderNodes(node.children || [], scope, ctx) + '</' + tag + '>';
