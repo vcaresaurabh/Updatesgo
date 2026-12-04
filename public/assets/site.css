@@ -103,6 +103,9 @@ html{scroll-behavior:auto}
 .ug-par,.ug-mag,.ug-card:hover{transform:none!important}
 .ug-px{translate:none!important}
 }
+@media (max-width:859px){
+.ug-bandimg{opacity:.2}
+}
 .ug p,.ug ul,.ug ol{margin:0}
 .ug p,.ug ul,.ug ol,.ug figure,.ug blockquote,.ug dl,.ug dd{margin:0}
 /* header states (handled by site.js and media queries) */
@@ -119,6 +122,7 @@ html{scroll-behavior:auto}
 .ug-header.menu-open .ug-if-menuOpen{display:contents}
 .ug .ug-line-h,.ug .ug-arrows{display:none!important}
 .ug .ug-line-v{display:block!important}
+.ug .ug-bandimg{opacity:.2!important}
 .ug .ug-steps{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}
 .ug .ug-step{flex-direction:row!important;align-items:flex-start!important;text-align:left!important}
 }
