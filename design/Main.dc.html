@@ -26,8 +26,11 @@ a{color:#4F46E5}a:hover{color:#3730A3}
 .ug.is-compact .ug-line-h,.ug.is-compact .ug-arrows{display:none!important}
 .ug.is-compact .ug-line-v{display:block}
 .ug.is-compact .ug-bandimg{opacity:.2}
+.ug-heroveil{background:linear-gradient(180deg,rgba(250,248,245,0) 70%,#FAF8F5 100%),linear-gradient(90deg,#FAF8F5 0%,rgba(250,248,245,.94) 34%,rgba(250,248,245,.62) 62%,rgba(250,248,245,.3) 100%)}
+.ug.is-compact .ug-heroveil{background:linear-gradient(180deg,rgba(250,248,245,.9) 0%,rgba(250,248,245,.84) 60%,#FAF8F5 100%)}
 @media (max-width:859px){
 .ug-bandimg{opacity:.2}
+.ug-heroveil{background:linear-gradient(180deg,rgba(250,248,245,.9) 0%,rgba(250,248,245,.84) 60%,#FAF8F5 100%)}
 }
 .ug.is-compact .ug-steps{grid-template-columns:minmax(0,1fr);gap:32px}
 .ug.is-compact .ug-step{flex-direction:row!important;align-items:flex-start!important;text-align:left!important}
@@ -124,6 +127,10 @@ html{scroll-behavior:auto}
 <div class="ug-p1">
 
 <section id="top" class="ug-hero" style="position: relative">
+<div aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden">
+<div class="ug-px" style="position: absolute; left: 0; right: 0; top: -70px; bottom: -70px; background-image: url('photos/hero-bg.jpg'); background-size: cover; background-position: 70% 40%"></div>
+<div class="ug-heroveil" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0"></div>
+</div>
 <div class="ug-glow" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 560px; height: 560px; margin: -280px 0 0 -280px; border-radius: 50%; background: radial-gradient(circle, rgba(167,139,250,0.20), rgba(125,211,252,0.10) 45%, rgba(125,211,252,0) 70%); opacity: 0; pointer-events: none"></div>
 <div style="position: relative; max-width: 1264px; margin: 0 auto; padding: clamp(32px, 3.4vw, 48px) clamp(20px, 4vw, 32px) clamp(56px, 6.2vw, 88px); display: flex; flex-wrap: wrap; align-items: center; gap: clamp(40px, 4.5vw, 64px)">
 <div class="ug-rv" style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
