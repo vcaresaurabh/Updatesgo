@@ -31,4 +31,4 @@ Any static host works (Apache, Nginx, LiteSpeed). Pages are folders with an `ind
 
 ## Photos
 
-Photos load from the Unsplash image CDN (images.unsplash.com) and are free to use under the Unsplash License. To swap one, change its URL in `design/*.dc.html` and rebuild.
+Photos are in `design/photos/` (copied to `public/assets/photos/`). They are free stock photos from Unsplash, used under the Unsplash License.

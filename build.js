@@ -113,6 +113,7 @@ function renderNode(node, scope, ctx) {
     v = fill(v, scope, escAttr);
     if (k === 'class') v = v.replace(/\s+/g, ' ').trim();
     if (k === 'href') v = rewriteHref(v);
+    if (k === 'src' || k === 'style') v = v.replace(/(^|\(')photos\//g, '$1/assets/photos/');
     out += ' ' + k + '="' + v + '"';
   }
   out += '>';
@@ -276,5 +277,6 @@ const order = ['Header', 'Main'].concat([...used].filter((n) => n !== 'Header' &
 write(path.join(OUT, 'assets/site.css'), buildCss(order));
 fs.copyFileSync(path.join(ROOT, 'src/site.js'), path.join(OUT, 'assets/site.js'));
 for (const f of fs.readdirSync(path.join(ROOT, 'src/static'))) fs.cpSync(path.join(ROOT, 'src/static', f), path.join(OUT, f), { recursive: true });
+fs.cpSync(path.join(SRC, 'photos'), path.join(OUT, 'assets/photos'), { recursive: true });
 for (const f of ['robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt']) write(path.join(OUT, f), slash(read(path.join(SEO, 'site-root', f))));
 console.log('Built ' + count + ' pages into public/');
