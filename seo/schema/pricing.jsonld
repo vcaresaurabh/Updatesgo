@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  "@id": "https://updatesgo.network/pricing#catalog",
+  "name": "UPDATESGO Network plans and pricing",
+  "url": "https://updatesgo.network/pricing",
+  "itemListElement": [
+    {
+      "@type": "Offer",
+      "name": "Web Penetration Test",
+      "description": "We safely try to break into your website, apps and APIs the way a hacker would.",
+      "url": "https://updatesgo.network/assessments/web-penetration-test",
+      "priceCurrency": "USD",
+      "seller": {
+        "@id": "https://updatesgo.network/#organization"
+      },
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Web Penetration Test",
+        "provider": {
+          "@id": "https://updatesgo.network/#organization"
+        }
+      },
+      "price": "2500.00"
+    },
+    {
+      "@type": "Offer",
+      "name": "Ransomware & Resiliency Assessment",
+      "description": "Checks how well you can spot, stop and recover from a ransomware attack.",
+      "url": "https://updatesgo.network/assessments/ransomware-readiness",
+      "priceCurrency": "USD",
+      "seller": {
+        "@id": "https://updatesgo.network/#organization"
+      },
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Ransomware & Resiliency Assessment",
+        "provider": {
+          "@id": "https://updatesgo.network/#organization"
+        }
+      },
+      "price": "6500.00"
+    },
+    {
+      "@type": "Offer",
+      "name": "Tabletop Exercise",
+      "description": "A guided practice run of a cyber attack, tailored to your business.",
+      "url": "https://updatesgo.network/assessments/tabletop-exercise",
+      "priceCurrency": "USD",
+      "seller": {
+        "@id": "https://updatesgo.network/#organization"
+      },
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Tabletop Exercise",
+        "provider": {
+          "@id": "https://updatesgo.network/#organization"
+        }
+      },
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "USD",
+        "description": "Custom quote"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Fully Managed",
+      "description": "We run all your IT and security: help desk, monitoring, endpoint protection, email security, network and firewall, cloud management, backup and disaster recovery.",
+      "url": "https://updatesgo.network/pricing",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "USD",
+        "description": "Custom quote"
+      },
+      "seller": {
+        "@id": "https://updatesgo.network/#organization"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Security Managed",
+      "description": "Security only, alongside your existing IT team: threat detection and response, endpoint monitoring, managed security operations, email filtering and MFA management.",
+      "url": "https://updatesgo.network/pricing",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "USD",
+        "description": "Custom quote"
+      },
+      "seller": {
+        "@id": "https://updatesgo.network/#organization"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Co-Managed",
+      "description": "We share the work with your in-house IT: Microsoft 365 security and backup, email filtering, firewall management, cloud and identity.",
+      "url": "https://updatesgo.network/pricing",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "USD",
+        "description": "Custom quote"
+      },
+      "seller": {
+        "@id": "https://updatesgo.network/#organization"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Compliance Add-on",
+      "description": "For Fully Managed or Security Managed plans: vCISO guidance, risk management, audit management and vendor risk checks.",
+      "url": "https://updatesgo.network/pricing",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "USD",
+        "description": "Custom quote"
+      },
+      "seller": {
+        "@id": "https://updatesgo.network/#organization"
+      }
+    }
+  ]
+}
+
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://updatesgo.network/pricing#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://updatesgo.network/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pricing",
+      "item": "https://updatesgo.network/pricing"
+    }
+  ]
+}

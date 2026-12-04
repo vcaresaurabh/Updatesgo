@@ -1,0 +1,576 @@
+# UPDATESGO Network
+
+> UPDATESGO Network is a cybersecurity, managed IT and compliance service for small and mid-sized US businesses. It is a service of UPDATESGO LLC. One-time security assessments have set prices; ongoing protection plans are quoted for each business.
+
+## Company facts
+- Brand: UPDATESGO Network
+- Legal entity: UPDATESGO LLC (United States)
+- Website: https://updatesgo.network
+- Address: 4243 Doral Drive, Muskegon, MI 49442-6814, USA
+- Phone: +1 810 584 0286
+- Email: support@updatesgo.com
+- Business hours: [YOUR HOURS]
+- Service area: United States (remote, plus on-site in [ONSITE AREA])
+- Sister brand: updatesgo.com (IT consulting and digital marketing, same company)
+
+## Managed Compliance
+URL: https://updatesgo.network/services/managed-compliance/
+
+What is Managed Compliance? UPDATESGO Network offers Managed Compliance for small and mid-sized US businesses that must follow security rules such as SOC 2, HIPAA, PCI-DSS or the FTC Safeguards Rule. We find the gaps, fix them with you and keep your proof up to date all year.
+
+Who it is for: Businesses that must follow SOC 2, HIPAA, PCI-DSS or FTC Safeguards rules.
+What is included: Gap check, policies, staff training, evidence tracking, audit support.
+Price: Custom quote.
+
+The problem it solves: Security rules are written by lawyers and auditors, not by busy owners. Most small businesses know they are supposed to comply, but not what that means day to day. The work piles up, policies go out of date and audits turn into a scramble. Meanwhile a failed audit or a lost contract can cost far more than doing it properly.
+
+What it looks like day to day: In the first few weeks we meet the people who know how your business really runs, read the policies you already have and look at how data moves through your systems. From that we build one list of everything that needs attention, sorted by risk. Each month after that we work through the list with you, update documents as things change and remind you when a review or training session is due. When an auditor, insurer or customer asks for proof, you point them to a tidy folder instead of starting a search. You always know what is done, what is next and who owns it.
+
+What we do:
+- Gap check: We compare what you do today with what the rules ask for.
+- Policies written for you: Clear, short policies your staff will actually read.
+- Fixing the gaps: We help put the missing safeguards in place.
+- Staff training: Simple sessions so everyone knows their part.
+- Evidence tracking: We collect and organize the proof auditors ask for.
+- Audit support: We sit alongside you when the auditor has questions.
+
+What you get:
+- A written gap report in plain English
+- A prioritized to-do list with owners and dates
+- A full set of policies tailored to your business
+- An organized evidence folder ready for auditors
+- Regular check-ins so nothing slips
+
+How it works:
+1. Review: We look at your current setup and the rules that apply to you.
+2. Fix: We close the gaps together, starting with the biggest risks.
+3. Maintain: We keep policies, training and evidence current through the year.
+
+Words explained:
+- SOC 2: A security report big companies ask their vendors for.
+- HIPAA: The US law that protects patient health information.
+- PCI-DSS: The security rules for any business that takes card payments.
+- FTC Safeguards Rule: A federal rule on protecting customers' financial data.
+
+Common questions:
+Q: Which rules apply to my business?
+A: It depends on what data you hold and who your customers are. Card payments point to PCI-DSS, patient records to HIPAA, customer financial data to the FTC Safeguards Rule, and enterprise customers often ask for SOC 2. We confirm this with you in the first review.
+
+Q: Do you issue the certificate or report?
+A: No. Independent auditors or assessors do that. Our job is to get you ready, keep you ready and support you during the audit.
+
+Q: How long does it take to get compliant?
+A: It varies with your size and starting point. After the gap check we give you a realistic timeline in writing, so there are no surprises.
+
+Q: Can you work with our current IT provider?
+A: Yes. We can handle compliance on its own and coordinate with whoever runs your IT.
+
+## Managed Cybersecurity
+URL: https://updatesgo.network/services/managed-cybersecurity/
+
+What is Managed Cybersecurity? UPDATESGO Network offers Managed Cybersecurity for small and mid-sized US businesses that want protection from hackers without hiring a security team. We monitor your systems, block threats and guide you through any incident.
+
+Who it is for: Businesses without a dedicated security person.
+What is included: Monitoring, threat response, device and email protection, login security.
+Price: Custom quote.
+
+The problem it solves: Most attacks do not look like the movies. They start with one convincing email, one reused password or one laptop that missed an update. Without someone watching, an intruder can sit quietly inside your systems for weeks. By the time you notice, files are locked or money has moved.
+
+What it looks like day to day: Day to day you will hardly notice us, and that is the point. Protection software runs quietly on each device and reports back to our team. When something looks unusual, such as a login from an unexpected place or a file behaving like a virus, we check it. Many alerts turn out to be harmless and you never hear about them. If one is real, we act first and contact you straight after, with a plain explanation of what happened and what we did. Each month you get a short report: what we saw, what we fixed and anything we think you should decide on.
+
+What we do:
+- Threat monitoring: We watch for unusual activity on your devices and accounts.
+- Fast response: When something looks wrong, we investigate and contain it.
+- Device protection: Security software on every laptop, desktop and server.
+- Email filtering: Scam and virus emails are stopped before they reach inboxes.
+- Login security: A second login step (MFA) on the accounts that matter.
+- Regular reports: A short summary of what we saw and what we did.
+
+What you get:
+- Security tools set up and managed for you
+- Alerts handled by people, not left in an inbox
+- A clear plan for what happens during an incident
+- Monthly plain-English reports
+- Advice whenever you are unsure about something
+
+How it works:
+1. Set up: We install protection and connect your systems to our monitoring.
+2. Watch: We keep an eye on activity and deal with alerts as they come in.
+3. Improve: We review what happened each month and tighten weak spots.
+
+Words explained:
+- MFA: A second login step, like a code sent to your phone.
+- Endpoint: Any device staff use: a laptop, phone or server.
+- Phishing: A fake email that tricks you into giving up passwords or money.
+
+Common questions:
+Q: Is antivirus not enough?
+A: Antivirus is one useful layer. It will not stop a stolen password or a convincing scam email, and it cannot decide what to do when something odd happens. People and process fill those gaps.
+
+Q: What hours do you monitor?
+A: Our monitoring hours are [YOUR MONITORING HOURS]. We agree response times with you in writing before we start.
+
+Q: What happens if we are attacked?
+A: We contain the problem first, then work out what was affected and help you recover. You get a written summary afterwards, including how to stop it happening again.
+
+Q: Can you work alongside our IT person?
+A: Yes. Many clients keep their own IT and bring us in for security only. See the Security Managed plan on our pricing page.
+
+## Managed IT
+URL: https://updatesgo.network/services/managed-it/
+
+What is Managed IT? UPDATESGO Network offers Managed IT for small and mid-sized US businesses that want reliable computers, a secure network and a help desk without employing a full IT department. We run day-to-day IT and build security in from the start.
+
+Who it is for: Businesses with no in-house IT, or a stretched one.
+What is included: Help desk, updates, network care, backups, new-starter setup.
+Price: Custom quote.
+
+The problem it solves: When IT is nobody's real job, updates get skipped, old accounts stay open and backups go unchecked. Each issue feels small until the day the network is down and nobody knows who to call. That day costs you far more than regular care would have.
+
+What it looks like day to day: Your staff get one phone number and one email address for anything that plugs in or logs on. A request might be a forgotten password, a printer that will not print or a laptop for someone starting on Monday. We fix what we can remotely, often while the person is still on the line, and arrange the rest. Behind the scenes we install updates, check backups and watch for hardware that is about to fail, so fewer problems reach your team at all. Every few months we sit down with you to review what came up, how much time it cost and what we would change next.
+
+What we do:
+- Help desk: Staff contact us directly when something stops working.
+- Updates and patches: We keep software current so known holes are closed.
+- Network care: Wi-Fi, firewall and internet kept healthy and secure.
+- Backup checks: We make sure your backups run and can be restored.
+- New starters and leavers: Accounts and devices set up, and shut down, properly.
+- Supplier contact: We deal with your internet, phone and software suppliers.
+
+What you get:
+- A named team who knows your setup
+- One place to send every IT request
+- An up-to-date list of your devices and accounts
+- Regular health reports
+- A plan for replacing ageing equipment
+
+How it works:
+1. Take stock: We document your devices, accounts and network.
+2. Tidy up: We fix urgent issues and set sensible standards.
+3. Look after: We handle daily requests and keep everything maintained.
+
+Words explained:
+- Help desk: The team you contact when something stops working.
+- Patch: A software update that fixes a security hole.
+- Firewall: A gatekeeper between your network and the internet.
+
+Common questions:
+Q: Do you replace our IT person?
+A: Only if you want us to. We can run everything (Fully Managed) or share the work with your in-house IT (Co-Managed).
+
+Q: Do you come on site?
+A: Most work is done remotely. On-site visits are available in [ONSITE AREA].
+
+Q: What are your support hours?
+A: Our support hours are [YOUR HOURS]. Support levels (Email-only, Basic, Standard and VIP) are listed on our pricing page.
+
+Q: Can you support Macs and PCs?
+A: Yes, along with phones, tablets and the cloud apps your team uses every day.
+
+## Secure Cloud Setup
+URL: https://updatesgo.network/services/secure-cloud/
+
+What is Secure Cloud Setup? UPDATESGO Network offers Secure Cloud Setup for US businesses that run on AWS, Microsoft Azure or Google Cloud. We design, review and lock down your cloud so only the right people can reach your data.
+
+Who it is for: Businesses moving to the cloud, or unsure theirs is secure.
+What is included: Design, access control, backups, activity logging, cost check.
+Price: Custom quote.
+
+The problem it solves: Cloud platforms are powerful, and easy to set up wrongly. A storage folder left open to the public, or an old staff login that still works, is all it takes. Many cloud leaks come down to a wrong setting rather than clever hacking, and they are hard to spot unless you know where to look.
+
+What it looks like day to day: We start by drawing a simple map of what you have in the cloud today: which services you use, who can log in and where your data sits. There is often a surprise or two on that map. We then fix the risky settings in order of importance, explaining each change before we make it. If you are new to the cloud, we plan the move with you and do it in stages, so there is always a way back. Afterwards we check in regularly, because cloud setups drift: people join and leave, new tools get added and a setting that was safe last year quietly changes.
+
+What we do:
+- Secure design: A layout that keeps sensitive systems separate from the rest.
+- Access control: Each person gets only the access their job needs.
+- Safe migration: We move your data across without losing or exposing it.
+- Backup and recovery: Copies kept safely, with a tested way to restore them.
+- Activity logging: A record of who did what, so problems can be traced.
+- Cost check: We flag services you are paying for and not using.
+
+What you get:
+- A diagram of your cloud that anyone can follow
+- A list of risky settings and how we fixed them
+- Clear access rules for staff and suppliers
+- A tested backup and restore plan
+- Ongoing reviews as your cloud changes
+
+How it works:
+1. Review: We check your current cloud, or plan a new one with you.
+2. Build and fix: We set it up properly and close any risky gaps.
+3. Keep watch: We review changes and keep settings safe over time.
+
+Words explained:
+- Cloud: Computers you rent online instead of owning.
+- AWS, Azure, Google Cloud: The three biggest cloud providers.
+- Least privilege: Giving each person only the access they need.
+
+Common questions:
+Q: Which cloud platforms do you support?
+A: AWS, Microsoft Azure and Google Cloud, plus everyday tools such as Microsoft 365 and Google Workspace.
+
+Q: Is the cloud safer than our office server?
+A: It can be, if it is set up well. The provider secures the buildings and hardware. You are still responsible for who can log in and how your data is shared.
+
+Q: Can you move us to the cloud?
+A: Yes. Cloud migration is available as a one-off project or as part of an ongoing plan.
+
+Q: Will we be locked into one provider?
+A: We recommend what fits your business and document everything, so you are free to change later.
+
+## Hardware Lifecycle (Depot)
+URL: https://updatesgo.network/services/hardware-lifecycle/
+
+What is Hardware Lifecycle (Depot)? UPDATESGO Network offers Hardware Lifecycle services for US businesses that want staff devices ready to use and safely disposed of. We buy, set up, ship, repair and retire your equipment for you.
+
+Who it is for: Businesses with remote staff or regular hiring.
+What is included: Buying, setup, shipping, repairs, tracking, secure wiping.
+Price: Custom quote.
+
+The problem it solves: Every device goes through the same journey: bought, set up, used, repaired and eventually replaced. When nobody manages that journey, new hires lose their first week, broken laptops stall work and old machines leave the building with customer data still on the drive.
+
+What it looks like day to day: When you hire someone, you tell us their role and start date. We prepare a device with the right apps, accounts and security settings and deliver it to their door or desk, ready to switch on. If a laptop breaks, we repair it or send a replacement so the person is not left waiting. We keep a simple record of every device: who has it, how old it is and when it is due to be replaced, which makes budgeting easier. When a device reaches the end of its life, we collect it, wipe it properly and confirm in writing that your data is gone.
+
+What we do:
+- Buying: We source the right devices for each role and budget.
+- Setup: Each device arrives with apps, accounts and security in place.
+- Shipping: Delivered straight to your office or your remote staff.
+- Repairs and swaps: We fix or replace faulty devices to keep people working.
+- Tracking: A live list of who has what, and how old it is.
+- Secure retirement: Old devices are wiped properly before recycling or resale.
+
+What you get:
+- Ready-to-work devices for every new starter
+- A current inventory of all equipment
+- Written confirmation that retired devices were wiped
+- A replacement schedule you can budget for
+- One contact for every hardware question
+
+How it works:
+1. Plan: We agree standard devices and setups for your roles.
+2. Deliver: We prepare and ship devices as people join or need replacements.
+3. Retire: We collect, wipe and recycle equipment at the end of its life.
+
+Words explained:
+- Depot: A central place where devices are prepared, repaired and stored.
+- Imaging: Loading a device with your standard apps and settings.
+- Data wipe: Erasing a drive so files cannot be recovered.
+
+Common questions:
+Q: Do we have to buy devices through you?
+A: No. We can set up and manage equipment you already own or buy elsewhere.
+
+Q: Can you ship to remote staff?
+A: Yes, anywhere in the United States.
+
+Q: What happens to old devices?
+A: We wipe the data, give you written confirmation and then recycle or resell the device as agreed with you.
+
+Q: Which brands do you supply?
+A: We supply [HARDWARE BRANDS].
+
+## SOC 2 Security
+URL: https://updatesgo.network/services/soc-2/
+
+What is SOC 2 Security? UPDATESGO Network offers SOC 2 readiness for US software and service companies whose customers ask for proof of security. We prepare your controls, policies and evidence so the independent audit goes smoothly.
+
+Who it is for: SaaS and service companies selling to larger businesses.
+What is included: Readiness check, policies, controls, evidence, audit support.
+Price: Custom quote.
+
+The problem it solves: Large customers want to know their data is safe with you before they sign. Without a SOC 2 report, every deal means another questionnaire and another delay. Doing SOC 2 alone is possible, but it pulls your best people away from the product for months.
+
+What it looks like day to day: SOC 2 work is mostly steady organizing, and we take most of it off your team. We run a short weekly check-in with one person on your side, agree the next few tasks and do as much of the writing and collecting as we can ourselves. Engineers are only pulled in for the changes that need them. As each safeguard goes live we save the proof straight away, so nothing has to be pieced together later. When the auditor arrives, we join the calls, find the evidence they ask for and help you answer follow-up questions. Your sales team can share progress with prospects along the way.
+
+What we do:
+- Readiness check: We measure where you are against what SOC 2 expects.
+- Scope advice: We help you choose what the report should cover.
+- Policies: The written rules auditors look for, kept short and usable.
+- Controls: We help put the technical safeguards in place.
+- Evidence: We gather and organize proof as you go, not at the last minute.
+- Audit support: We work with your chosen auditor and answer their questions.
+
+What you get:
+- A readiness report with a clear list of gaps
+- A project plan with owners and dates
+- A complete policy set
+- An evidence library your auditor can work from
+- Help answering customer security questionnaires
+
+How it works:
+1. Assess: We run the readiness check and agree the scope.
+2. Prepare: We close gaps and build your policies and evidence.
+3. Audit: We support you while an independent auditor does the review.
+
+Words explained:
+- SOC 2: A security report big companies ask their vendors for.
+- Type 1 and Type 2: Type 1 checks your setup on one day. Type 2 checks it over months.
+- Controls: The safeguards you have in place, such as access rules.
+- Auditor: An independent firm that reviews you and writes the report.
+
+Common questions:
+Q: Do you issue the SOC 2 report?
+A: No. Only an independent audit firm can. We get you ready and support you through the audit.
+
+Q: Should we start with Type 1 or Type 2?
+A: Type 1 is quicker and shows your setup at a point in time. Type 2 covers several months and carries more weight. We help you pick based on what your customers ask for.
+
+Q: How long does SOC 2 take?
+A: It depends on your starting point and the type of report. We give you a written timeline after the readiness check.
+
+Q: Is SOC 2 required by law?
+A: No. It is a standard customers ask for, not a legal requirement.
+
+## HIPAA Security
+URL: https://updatesgo.network/services/hipaa/
+
+What is HIPAA Security? UPDATESGO Network offers HIPAA security support for US healthcare practices and the companies that work with them. We put the required safeguards in place, train your staff and keep your documentation ready for review.
+
+Who it is for: Clinics, practices and their business partners.
+What is included: Risk assessment, safeguards, training, documentation.
+Price: Custom quote.
+
+The problem it solves: Patient records are among the most sensitive data there is, and the rules for protecting them are detailed. Small practices rarely have a compliance officer, so risk assessments go undone and staff are never trained. A lost laptop or a misdirected email can then turn into a reportable breach.
+
+What it looks like day to day: We begin with a walk-through of a normal day in your practice: how appointments are booked, where records are stored, who can open them and how information reaches labs, insurers and patients. That shows us where patient data could leak. We then fix the biggest risks first, which are often simple things like laptops that are not encrypted, shared logins or email sent to the wrong person. Staff training is short and practical, built around situations your team actually meets. Each year we repeat the risk assessment, update your documents and check that new staff and new systems have been brought into line.
+
+What we do:
+- Risk assessment: The formal review HIPAA requires, done with you.
+- Technical safeguards: Encryption (scrambling data), access controls and secure email.
+- Policies and procedures: Written rules for handling patient information.
+- Staff training: Practical sessions on privacy and spotting scams.
+- Partner agreements: Help with the contracts HIPAA requires with your suppliers.
+- Breach plan: Clear steps to follow if patient data is exposed.
+
+What you get:
+- A documented risk assessment
+- A prioritized plan to fix what it finds
+- Policies your staff can follow
+- Training records for every team member
+- A tidy file of proof for audits or reviews
+
+How it works:
+1. Assess: We review how patient data moves through your business.
+2. Protect: We put safeguards, policies and training in place.
+3. Maintain: We repeat reviews and keep records current each year.
+
+Words explained:
+- HIPAA: The US law that protects patient health information.
+- PHI: Protected health information: anything that identifies a patient.
+- Business associate: A supplier that handles patient data for you.
+- Encryption: Scrambling data so only authorized people can read it.
+
+Common questions:
+Q: Does HIPAA apply to my business?
+A: It applies to healthcare providers, health plans and the companies that handle patient data for them. If you are unsure, we can help you work it out.
+
+Q: Is there an official HIPAA certificate?
+A: No. There is no government-issued HIPAA certification. What matters is that the required safeguards are in place and documented.
+
+Q: What happens if patient data is exposed?
+A: HIPAA sets out who must be told and by when. We help you follow those steps and reduce the chance of it happening again.
+
+Q: Can you train our staff?
+A: Yes. Training is included and we keep a record of who has completed it.
+
+## FTC Safeguards Rule
+URL: https://updatesgo.network/services/ftc-safeguards/
+
+What is the FTC Safeguards Rule service? UPDATESGO Network offers FTC Safeguards Rule support for US businesses that handle customer financial data, such as car dealerships, lenders and tax preparers. We build the written security program the rule requires and help you keep it running.
+
+Who it is for: Dealerships, lenders, tax firms and similar businesses.
+What is included: Risk assessment, security program, safeguards, training, testing.
+Price: Custom quote.
+
+The problem it solves: The FTC Safeguards Rule covers many businesses that do not think of themselves as financial firms. It asks for a written security program, a named person in charge, regular risk assessments and specific protections for customer data. For a busy dealership or tax office, that is a lot to take on alone.
+
+What it looks like day to day: We start by listing every place customer financial information lives in your business: the dealer or loan system, email, paper files, scanners and backups. From that we write your security program in plain language, so your managers can actually follow it. We help you choose who will be the named person in charge and support them in the role. Then we work through the protections the rule expects, such as a second login step and encryption, at a pace your team can manage. Each year we test the safeguards, refresh staff training and prepare the written report for your owners or board.
+
+What we do:
+- Risk assessment: A written review of where customer data could be exposed.
+- Security program: The documented plan the rule asks every business to have.
+- Access and encryption: Limits on who sees customer data, and scrambling it for safety.
+- Login protection: A second login step (MFA) on systems holding customer data.
+- Staff training: Short sessions so employees handle data correctly.
+- Testing and reporting: Regular checks, plus the reports the rule expects.
+
+What you get:
+- A written information security program
+- A documented risk assessment
+- An incident response plan
+- Training records for your staff
+- Reports ready for your owners or board
+
+How it works:
+1. Assess: We map the customer data you hold and the risks to it.
+2. Build: We write your security program and add the safeguards.
+3. Run: We test, train and report so the program stays alive.
+
+Words explained:
+- FTC: The Federal Trade Commission, a US consumer protection agency.
+- Safeguards Rule: A federal rule on protecting customers' financial data.
+- Qualified Individual: The person named as responsible for your security program.
+- MFA: A second login step, like a code sent to your phone.
+
+Common questions:
+Q: Does the rule apply to my business?
+A: It covers many businesses that handle consumer financial information, including car dealerships that arrange financing, lenders and tax preparers. We can help you confirm whether you are covered.
+
+Q: Do we need a dedicated security officer?
+A: The rule asks you to name a Qualified Individual to oversee your program. That can be someone on your team or an outside provider working under your direction.
+
+Q: What if we already have an IT provider?
+A: We can work alongside them. They keep running your systems while we handle the program, documentation and testing.
+
+Q: Is this a one-time project?
+A: No. The rule expects ongoing assessment, testing and training, so we stay involved after the initial setup.
+
+## Web Penetration Test
+URL: https://updatesgo.network/assessments/web-penetration-test/
+Price: $2,500
+
+What is a Web Penetration Test? UPDATESGO Network offers a Web Penetration Test for US businesses that run a website, web app or API (a connection between apps). For $2,500 we test it the way an attacker would and give you a clear report with fixes.
+
+Who it is for: Any business with a website, web app or API.
+
+What we check:
+- OWASP Top 10 checks (the ten most common website weaknesses)
+- API security (the connections between your apps)
+- Login and session security
+- Access controls (who can see what)
+- Business-logic abuse (misusing features in ways you did not intend)
+- Third-party and misconfiguration risks
+- Authenticated testing (testing while logged in)
+
+What you receive:
+- Executive summary
+- Technical report
+- Fix guidance
+- Safe proof-of-concept demos
+- Retest option
+
+Common questions:
+Q: Will the test break my website?
+A: We test carefully and agree timing with you first. The aim is to find weaknesses, not to cause downtime.
+
+Q: What does the $2,500 cover?
+A: It covers the scope we agree with you in writing before we start: [WHAT THE $2,500 COVERS].
+
+Q: Do you retest after we fix things?
+A: Yes. A retest is available so you can confirm the fixes worked.
+
+Q: How long does it take?
+A: It depends on the size of your site. We confirm dates when we agree the scope.
+
+## Ransomware & Resiliency Assessment
+URL: https://updatesgo.network/assessments/ransomware-readiness/
+Price: $6,500
+
+What is a Ransomware & Resiliency Assessment? UPDATESGO Network offers this assessment for US businesses that want to know whether they could recover if hackers locked their files. For $6,500 we test your backups, defenses and plans, then give you a scorecard and a fix-it roadmap.
+
+Who it is for: Businesses that could not afford days of downtime.
+
+What we check:
+- Backup and restore testing
+- Recovery-time targets (how fast you need to be back up)
+- Detection and containment review (spotting and stopping an attack)
+- Login and access controls
+- Response playbook review (your step-by-step plan)
+- Business continuity check (keeping work going)
+
+What you receive:
+- Executive summary
+- Technical findings
+- Recovery scorecard
+- Updated playbooks
+- Fix-it roadmap
+- Optional retest
+
+Common questions:
+Q: What is ransomware?
+A: A type of attack that locks your files and demands payment to unlock them.
+
+Q: Do you test our real backups?
+A: Yes. We check that they run and that data can actually be restored, and we agree with your team what to test.
+
+Q: Will this disrupt our work?
+A: We plan testing with you to avoid busy periods.
+
+Q: What happens after the assessment?
+A: You get a scorecard and a prioritized roadmap. You can make the fixes yourself or ask us to help.
+
+## Tabletop Exercise
+URL: https://updatesgo.network/assessments/tabletop-exercise/
+Price: Custom quote
+
+What is a Tabletop Exercise? UPDATESGO Network offers Tabletop Exercises for US businesses that want to rehearse their response to a cyber attack. We design a realistic scenario, guide your team through it and report what to improve. Pricing is by custom quote, and we reply within one business day.
+
+Who it is for: Leaders and staff who would handle a real incident.
+
+What we check:
+- A scenario built around your business
+- A guided session with your team
+- Decision points for leaders, IT and staff
+- No real systems are touched
+
+What you receive:
+- Session summary
+- What worked well
+- Gaps to fix, in priority order
+- Suggested updates to your plan
+
+Common questions:
+Q: What is a tabletop exercise?
+A: A discussion-based practice. Your team talks through a pretend attack step by step, with no real systems involved.
+
+Q: Who should attend?
+A: The people who would make decisions in a real incident: owners, managers, IT and whoever speaks to customers.
+
+Q: How long does it take?
+A: We agree the length with you when we design the session.
+
+Q: How is it priced?
+A: By custom quote, based on the scenario and the number of people. We reply to requests within one business day.
+
+## Ongoing protection plans (custom quote)
+- Fully Managed: We run all your IT and security: help desk, monitoring, endpoint protection, email security, network and firewall, cloud management, backup and disaster recovery.
+- Security Managed: Security only, alongside your existing IT team: threat detection and response, endpoint monitoring, managed security operations, email filtering and MFA management.
+- Co-Managed: We share the work with your in-house IT: Microsoft 365 security and backup, email filtering, firewall management, cloud and identity.
+- Compliance Add-on: For Fully Managed or Security Managed plans: vCISO guidance, risk management, audit management and vendor risk checks.
+
+## General questions
+Q: Do I really need cybersecurity if my business is small?
+A: Yes. Attackers often go after small businesses because they expect them to be less protected. Getting a few basics right makes you a much harder target.
+
+Q: What does UPDATESGO Network do?
+A: We protect small and mid-sized US businesses from hackers and IT problems. That covers managed cybersecurity, managed IT, cloud security, device management and help meeting rules such as SOC 2, HIPAA and the FTC Safeguards Rule.
+
+Q: Who is behind UPDATESGO Network?
+A: UPDATESGO Network is a service of UPDATESGO LLC, a US company based at 4243 Doral Drive, Muskegon, Michigan. Our sister brand, updatesgo.com, offers IT consulting and digital marketing.
+
+Q: Do you work with businesses outside Michigan?
+A: Yes. We work remotely with businesses across the United States. On-site visits are available in [ONSITE AREA].
+
+Q: How much does it cost?
+A: One-time assessments have set prices: $2,500 for a Web Penetration Test and $6,500 for a Ransomware & Resiliency Assessment. Ongoing plans are quoted for your business, so you only pay for what you need.
+
+Q: What is the difference between Fully Managed, Security Managed and Co-Managed?
+A: Fully Managed means we run all your IT and security. Security Managed means we handle security while your own IT team does the rest. Co-Managed means we share the work with your in-house IT.
+
+Q: Do I have to sign a long contract?
+A: One-time assessments, ad-hoc support and one-off projects need no ongoing contract. Plan terms are set out in your quote: [CONTRACT TERMS].
+
+Q: Can you work with Microsoft 365, Google Workspace or AWS?
+A: Yes, all three. We also work with most of the everyday tools small businesses use for email, files and websites.
+
+Q: What does a free security check involve?
+A: We look at your computers, accounts, backups and website. Then we tell you, in plain English, what is fine and what needs fixing. You decide what happens next.
+
+Q: Will this slow down my computers or website?
+A: It should not. We pick lightweight tools and schedule heavier jobs, like scans and updates, outside your busy hours.
+
+Q: How quickly can you help if something goes wrong?
+A: Call +1 810 584 0286 or send us a message. We aim to reply within [RESPONSE TIME].
+
+Q: What is your refund policy?
+A: It is set out in full on our Refund Policy page. In short: [REFUND SUMMARY].

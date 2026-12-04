@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UPDATESGO Network home, mobile, part 1 of 3</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#FAF8F5;-webkit-font-smoothing:antialiased}
+.ug h1,.ug h2,.ug h3{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#14161F;text-wrap:balance}
+.ug p,.ug ul,.ug ol,.ug figure,.ug blockquote{margin:0}
+.ug ul,.ug ol{padding:0;list-style:none}
+.ug summary{list-style:none;cursor:pointer}
+.ug summary::-webkit-details-marker{display:none}
+.ug-gt{background:linear-gradient(90deg,#6366F1,#A78BFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ug.is-compact .ug-line-h,.ug.is-compact .ug-arrows{display:none!important}
+.ug.is-compact .ug-line-v{display:block}
+.ug.is-compact .ug-steps{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.ug.is-compact .ug-step{flex-direction:row!important;align-items:flex-start!important;text-align:left!important}
+.ug.part-1 .ug-p2,.ug.part-1 .ug-p3,.ug.part-2 .ug-header,.ug.part-2 .ug-p1,.ug.part-2 .ug-p3,.ug.part-3 .ug-header,.ug.part-3 .ug-p1,.ug.part-3 .ug-p2{display:none!important}
+.ug.part-2,.ug.part-3{padding-top:0!important}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 4800px; background: #FAF8F5">
+<dc-import name="Main" part="1" compact="{{ true }}" hint-size="390px,4800px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":4800}}'>
+class Component extends DCLogic {
+renderVals() {
+return { };
+}
+}
+</script>
+</body>
+</html>

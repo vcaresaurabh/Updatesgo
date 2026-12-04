@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://updatesgo.network/resources/3-2-1-backup-rule#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://updatesgo.network/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Resources",
+      "item": "https://updatesgo.network/resources"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The 3-2-1 backup rule",
+      "item": "https://updatesgo.network/resources/3-2-1-backup-rule"
+    }
+  ]
+}

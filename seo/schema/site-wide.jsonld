@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "@id": "https://updatesgo.network/#organization",
+      "name": "UPDATESGO Network",
+      "legalName": "UPDATESGO LLC",
+      "url": "https://updatesgo.network/",
+      "logo": "https://updatesgo.network/[LOGO FILE].png",
+      "image": "https://updatesgo.network/[OG IMAGE 1200x630].png",
+      "description": "Cybersecurity, managed IT and compliance services for small and mid-sized US businesses.",
+      "telephone": "+1 810 584 0286",
+      "email": "support@updatesgo.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4243 Doral Drive",
+        "addressLocality": "Muskegon",
+        "addressRegion": "MI",
+        "postalCode": "49442-6814",
+        "addressCountry": "US"
+      },
+      "openingHours": "[YOUR HOURS, e.g. Mo-Fr 09:00-18:00]",
+      "areaServed": {
+        "@type": "Country",
+        "name": "US"
+      },
+      "foundingDate": "[YEAR]",
+      "founder": {
+        "@type": "Person",
+        "name": "[NAME]",
+        "jobTitle": "[TITLE]"
+      },
+      "sameAs": [
+        "https://updatesgo.com",
+        "[LinkedIn URL]",
+        "[Facebook URL]",
+        "[X URL]"
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "UPDATESGO LLC",
+        "legalName": "UPDATESGO LLC"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://updatesgo.network/#website",
+      "url": "https://updatesgo.network/",
+      "name": "UPDATESGO Network",
+      "publisher": {
+        "@id": "https://updatesgo.network/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://updatesgo.network/resources?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}

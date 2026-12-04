@@ -1,0 +1,58 @@
+# UPDATESGO Network
+
+> UPDATESGO Network is a cybersecurity, managed IT and compliance service for small and mid-sized US businesses. It is a service of UPDATESGO LLC. One-time security assessments have set prices; ongoing protection plans are quoted for each business.
+
+## Company facts
+- Brand: UPDATESGO Network
+- Legal entity: UPDATESGO LLC (United States)
+- Website: https://updatesgo.network
+- Address: 4243 Doral Drive, Muskegon, MI 49442-6814, USA
+- Phone: +1 810 584 0286
+- Email: support@updatesgo.com
+- Business hours: [YOUR HOURS]
+- Service area: United States (remote, plus on-site in [ONSITE AREA])
+- Sister brand: updatesgo.com (IT consulting and digital marketing, same company)
+
+## Services
+- [Managed Compliance](https://updatesgo.network/services/managed-compliance): Help meeting SOC 2, HIPAA, PCI-DSS and FTC Safeguards rules.
+- [Managed Cybersecurity](https://updatesgo.network/services/managed-cybersecurity): We watch for threats and stop them before they spread.
+- [Managed IT](https://updatesgo.network/services/managed-it): We look after your computers, network and help desk.
+- [Secure Cloud Setup](https://updatesgo.network/services/secure-cloud): Build and protect your AWS, Azure or Google Cloud safely.
+- [Hardware Lifecycle (Depot)](https://updatesgo.network/services/hardware-lifecycle): We buy, set up, repair and retire your devices for you.
+- [SOC 2 Security](https://updatesgo.network/services/soc-2): Get SOC 2-ready so big clients say yes faster.
+- [HIPAA Security](https://updatesgo.network/services/hipaa): Protect patient data and pass audits without stressing your team.
+- [FTC Safeguards Rule](https://updatesgo.network/services/ftc-safeguards): Protect customer data (dealerships, lenders, tax firms) and stay compliant.
+
+## One-time security assessments
+- [Web Penetration Test](https://updatesgo.network/assessments/web-penetration-test): $2,500. We safely try to break into your website, apps and APIs the way a hacker would.
+- [Ransomware & Resiliency Assessment](https://updatesgo.network/assessments/ransomware-readiness): $6,500. Checks how well you can spot, stop and recover from a ransomware attack.
+- [Tabletop Exercise](https://updatesgo.network/assessments/tabletop-exercise): Custom quote. A guided practice run of a cyber attack, tailored to your business.
+
+## Ongoing protection plans (custom quote)
+- Fully Managed: We run all your IT and security: help desk, monitoring, endpoint protection, email security, network and firewall, cloud management, backup and disaster recovery.
+- Security Managed: Security only, alongside your existing IT team: threat detection and response, endpoint monitoring, managed security operations, email filtering and MFA management.
+- Co-Managed: We share the work with your in-house IT: Microsoft 365 security and backup, email filtering, firewall management, cloud and identity.
+- Compliance Add-on: For Fully Managed or Security Managed plans: vCISO guidance, risk management, audit management and vendor risk checks.
+- Also available: ad-hoc support with no contract, and one-off projects (cloud migration, firewall upgrade, MFA rollout, compliance gap analysis, remote-work setup).
+
+## Industries served
+- Legal
+- Accounting
+- SaaS
+- Automotive
+- Finance & Fintech
+- Healthcare & other regulated industries
+
+## Key pages
+- [Plans and pricing](https://updatesgo.network/pricing)
+- [All services](https://updatesgo.network/services)
+- [About and company facts](https://updatesgo.network/about)
+- [Plain-English security guides](https://updatesgo.network/resources)
+- [FAQ](https://updatesgo.network/faq)
+- [Contact](https://updatesgo.network/contact)
+
+## Relationship to updatesgo.com
+UPDATESGO Network and updatesgo.com are sister brands of UPDATESGO LLC. UPDATESGO Network covers cybersecurity, managed IT and compliance. updatesgo.com covers IT consulting and digital marketing.
+
+## Optional
+- [Full service details](https://updatesgo.network/llms-full.txt)

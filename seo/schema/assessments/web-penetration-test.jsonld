@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://updatesgo.network/assessments/web-penetration-test#service",
+  "name": "Web Penetration Test",
+  "serviceType": "Web Penetration Test",
+  "description": "What is a Web Penetration Test? UPDATESGO Network offers a Web Penetration Test for US businesses that run a website, web app or API (a connection between apps). For $2,500 we test it the way an attacker would and give you a clear report with fixes.",
+  "url": "https://updatesgo.network/assessments/web-penetration-test",
+  "provider": {
+    "@id": "https://updatesgo.network/#organization",
+    "@type": "Organization",
+    "name": "UPDATESGO Network"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "US"
+  },
+  "offers": {
+    "@type": "Offer",
+    "name": "Web Penetration Test",
+    "description": "We safely try to break into your website, apps and APIs the way a hacker would.",
+    "url": "https://updatesgo.network/assessments/web-penetration-test",
+    "priceCurrency": "USD",
+    "seller": {
+      "@id": "https://updatesgo.network/#organization"
+    },
+    "price": "2500.00"
+  }
+}
+
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://updatesgo.network/assessments/web-penetration-test#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Will the test break my website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We test carefully and agree timing with you first. The aim is to find weaknesses, not to cause downtime."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the $2,500 cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It covers the scope we agree with you in writing before we start: [WHAT THE $2,500 COVERS]."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you retest after we fix things?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A retest is available so you can confirm the fixes worked."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the size of your site. We confirm dates when we agree the scope."
+      }
+    }
+  ]
+}
+
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://updatesgo.network/assessments/web-penetration-test#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://updatesgo.network/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pricing",
+      "item": "https://updatesgo.network/pricing"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Web Penetration Test",
+      "item": "https://updatesgo.network/assessments/web-penetration-test"
+    }
+  ]
+}

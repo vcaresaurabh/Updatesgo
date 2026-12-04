@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UPDATESGO Network service page template</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FAF8F5;-webkit-font-smoothing:antialiased}
+a{color:#4F46E5}a:hover{color:#3730A3}
+.ug :focus-visible{outline:2px solid #4F46E5;outline-offset:3px}
+.ug h1,.ug h2,.ug h3{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#14161F;text-wrap:balance}
+.ug p,.ug ul,.ug ol,.ug figure,.ug blockquote,.ug dl,.ug dd{margin:0}
+.ug ul,.ug ol{padding:0;list-style:none}
+.ug summary{list-style:none;cursor:pointer}
+.ug summary::-webkit-details-marker{display:none}
+.ug-gt{background:linear-gradient(90deg,#6366F1,#A78BFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ug-tip .ug-tipbox{translate:-50% 4px;transition:opacity .4s ease,translate .4s ease}
+.ug-tip:hover .ug-tipbox,.ug-tip:focus .ug-tipbox{opacity:1!important;translate:-50% 0}
+</style>
+</helmet>
+<div class="ug" style="position: relative; min-height: 100vh; padding-top: 76px; overflow-x: clip; background: #FAF8F5; color: #14161F; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.6">
+<dc-import name="Header" current="services" hint-size="100%,76px"></dc-import>
+<main>
+
+<section class="ug-hero" style="position: relative">
+<div class="ug-glow" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 520px; height: 520px; margin: -260px 0 0 -260px; border-radius: 50%; background: radial-gradient(circle, rgba(167,139,250,0.18), rgba(125,211,252,0.08) 45%, rgba(125,211,252,0) 70%); opacity: 0; pointer-events: none"></div>
+<div style="position: relative; max-width: 1264px; margin: 0 auto; padding: 20px clamp(20px, 4vw, 32px) clamp(40px, 4.4vw, 64px); display: flex; flex-direction: column; gap: clamp(20px, 2.2vw, 32px)">
+<nav aria-label="Breadcrumb">
+<ol style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; color: #5B6170">
+<li><a href="Main.dc.html" style="color: #5B6170">Home</a></li>
+<li aria-hidden="true">/</li>
+<li><a href="Services.dc.html" style="color: #5B6170">Services</a></li>
+<li aria-hidden="true">/</li>
+<li aria-current="page" style="color: #14161F">{{ s.name }}</li>
+</ol>
+</nav>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 4.5vw, 64px)">
+<div class="ug-rv" style="flex: 1.3 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<ul aria-label="Topics" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ tags }}" as="tag" hint-placeholder-count="3">
+<li><a href="Resources.dc.html" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 999px; font-size: 13px; font-weight: 600; color: #4F46E5; text-decoration: none">{{ tag.t }}</a></li>
+</sc-for>
+</ul>
+<h1 style="font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.08; letter-spacing: -0.035em">{{ s.h1 }}</h1>
+<p style="max-width: 620px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: clamp(18px, 1.5vw, 21px); font-weight: 600; line-height: 1.45; color: #14161F">{{ s.promise }}</p>
+<p style="max-width: 620px; color: #5B6170">{{ s.summary }}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="ug-primary ug-mag" href="Contact.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 28px; background: linear-gradient(100deg, #4F46E5, #6D4AF0 55%, #7C3AED); border-radius: 999px; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 12px 28px -14px rgba(79,70,229,0.65)">Talk to an Expert</a>
+<a class="ug-outline ug-mag" href="Pricing.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 28px; background: #FFFFFF; border: 1px solid #CFC9BE; border-radius: 999px; color: #14161F; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap">See plans and pricing</a>
+</div>
+</div>
+<div class="ug-rv ug-s2" role="img" aria-label="{{ illo }}" style="flex: 1 1 320px; min-width: 0; position: relative; height: clamp(260px, 26vw, 360px)">
+<div class="ug-px" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0">
+<div class="ug-mask" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-image: radial-gradient(#C8C2EE 1.2px, transparent 1.4px); background-size: 22px 22px; opacity: 0.7"></div>
+<div class="ug-par ug-d1" style="position: absolute; left: 6%; top: 6%; width: 50%; aspect-ratio: 1"><div class="ug-drift" style="width: 100%; height: 100%; border-radius: 50%; background: #6366F1; opacity: 0.2; filter: blur(52px)"></div></div>
+<div class="ug-par ug-d2" style="position: absolute; right: 2%; bottom: 0; width: 54%; aspect-ratio: 1"><div class="ug-drift2" style="width: 100%; height: 100%; border-radius: 50%; background: #FBC2A8; opacity: 0.55; filter: blur(52px)"></div></div>
+<div class="ug-par ug-d1" style="position: absolute; right: 12%; top: 2%; width: 30%; aspect-ratio: 1"><div class="ug-drift" style="width: 100%; height: 100%; border-radius: 50%; background: #7DD3FC; opacity: 0.3; filter: blur(44px)"></div></div>
+</div>
+<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center">
+<div class="ug-par ug-d3"><div class="ug-float" style="width: clamp(112px, 11vw, 148px); aspect-ratio: 1; border-radius: 36px; background: #FFFFFF; border: 1px solid #ECE8E1; box-shadow: 0 28px 48px -20px rgba(99,102,241,0.4); display: flex; align-items: center; justify-content: center; color: #4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 46%; height: 46%"><path d="{{ icon }}"></path></svg></div></div>
+</div>
+<div class="ug-par ug-dn" style="position: absolute; left: 0; top: 14%">
+<div class="ug-float2" style="display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 10px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 16px; box-shadow: 0 16px 32px -18px rgba(20,22,31,0.28); font-size: clamp(13px, 1.05vw, 15px); font-weight: 600; line-height: 1.3; white-space: nowrap"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #EEF2FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>{{ chipA }}</div>
+</div>
+<div class="ug-par ug-d2" style="position: absolute; right: 0; bottom: 12%">
+<div class="ug-float3" style="display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 10px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 16px; box-shadow: 0 16px 32px -18px rgba(20,22,31,0.28); font-size: clamp(13px, 1.05vw, 15px); font-weight: 600; line-height: 1.3; white-space: nowrap"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #EEF2FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"></path></svg></span>{{ chipB }}</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Key facts" style="padding: 0 0 clamp(32px, 4vw, 56px)">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px)">
+<div class="ug-rv" style="background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(20px, 2.2vw, 28px) clamp(20px, 2.4vw, 32px); display: flex; flex-direction: column; gap: 16px; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<h2 style="font-size: 15px; font-weight: 700; line-height: 1.4; color: #4F46E5">Key facts</h2>
+<dl style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px 32px">
+<sc-for list="{{ facts }}" as="f" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<dt style="font-size: 14px; font-weight: 600; color: #5B6170">{{ f.k }}</dt>
+<dd style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 17px; font-weight: 600; line-height: 1.4; color: #14161F">{{ f.v }}</dd>
+</div>
+</sc-for>
+</dl>
+</div>
+</div>
+</section>
+
+<section style="padding: clamp(32px, 4vw, 56px) 0">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(32px, 4.5vw, 64px)">
+<div class="ug-rv" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">Who is this for?</h2>
+<ul style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{ who }}" as="w" hint-placeholder-count="3">
+<li style="display: flex; align-items: flex-start; gap: 12px; color: #14161F"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px; color: #4F46E5"><path d="M5 12l4.5 4.5L19 7"></path></svg><span>{{ w.t }}</span></li>
+</sc-for>
+</ul>
+</div>
+<div class="ug-rv ug-s1" style="flex: 1.2 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">What problem does it solve?</h2>
+<p style="color: #5B6170">{{ s.problem }}</p>
+</div>
+</div>
+</section>
+
+<section style="padding: clamp(16px, 2vw, 28px) 0">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px)">
+<div class="ug-rv" style="max-width: 860px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">What does it look like day to day?</h2>
+<p style="color: #5B6170">{{ s.day }}</p>
+</div>
+</div>
+</section>
+
+<section style="padding: clamp(32px, 4vw, 56px) 0">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(24px, 2.8vw, 40px)">
+<h2 class="ug-rv" style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">What does UPDATESGO Network do?</h2>
+<ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: clamp(16px, 1.7vw, 24px)">
+<sc-for list="{{ what }}" as="item" hint-placeholder-count="6">
+<li class="ug-card ug-rv" style="display: flex; align-items: flex-start; gap: 16px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 24px; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ item.icon }}"></path></svg></span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="font-size: 18px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em">{{ item.t }}</h3>
+<p style="font-size: 16px; line-height: 1.55; color: #5B6170">{{ item.d }}</p>
+</div>
+</li>
+</sc-for>
+</ul>
+</div>
+</section>
+
+<section style="padding: clamp(32px, 4vw, 56px) 0">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(32px, 4.5vw, 64px)">
+<div class="ug-rv" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">What do you get?</h2>
+<ul style="background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 8px 24px">
+<sc-for list="{{ get }}" as="g" hint-placeholder-count="5">
+<li style="display: flex; align-items: flex-start; gap: 12px; padding: 14px 0; border-top: {{ g.rule }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 4px; color: #4F46E5"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7l-4-4zM14 3v4h4M9 14l2 2 4-4"></path></svg><span>{{ g.t }}</span></li>
+</sc-for>
+</ul>
+</div>
+<div class="ug-rv ug-s1" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">How does it work?</h2>
+<ol style="display: flex; flex-direction: column; gap: 20px">
+<sc-for list="{{ steps }}" as="st" hint-placeholder-count="3">
+<li style="display: flex; align-items: flex-start; gap: 16px">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #FFFFFF; border: 1px solid #ECE8E1; box-shadow: 0 10px 24px -14px rgba(79,70,229,0.45); display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 18px; font-weight: 700; color: #4F46E5">{{ st.n }}</span>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h3 style="font-size: 19px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em">{{ st.t }}</h3>
+<p style="color: #5B6170">{{ st.d }}</p>
+</div>
+</li>
+</sc-for>
+</ol>
+</div>
+</div>
+</section>
+
+<section aria-label="Words explained" style="padding: clamp(16px, 2vw, 28px) 0">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px)">
+<div class="ug-rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px">
+<h2 style="font-size: 17px; font-weight: 700; line-height: 1.4">Words explained</h2>
+<p style="font-size: 15px; color: #5B6170">Hover or tap a word.</p>
+<sc-for list="{{ terms }}" as="term" hint-placeholder-count="3">
+<button type="button" class="ug-tip" style="position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 999px; font-family: inherit; font-size: 15px; font-weight: 600; color: #14161F; cursor: help">{{ term.t }}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #4F46E5"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path></svg><span class="ug-tipbox" role="tooltip" style="position: absolute; left: 50%; bottom: calc(100% + 10px); z-index: 5; width: max-content; max-width: 260px; padding: 10px 14px; background: #14161F; border-radius: 12px; color: #FFFFFF; font-size: 14px; font-weight: 400; line-height: 1.45; text-align: left; opacity: 0; pointer-events: none">{{ term.d }}</span></button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="padding: clamp(32px, 4vw, 56px) 0">
+<div style="max-width: 864px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(24px, 2.8vw, 40px)">
+<h2 class="ug-rv" style="text-align: center; font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">{{ faqTitle }}</h2>
+<div class="ug-rv ug-s1" style="background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 4px clamp(20px, 2.2vw, 32px); box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<sc-for list="{{ faqs }}" as="item" hint-placeholder-count="4">
+<details style="border-top: {{ item.rule }}">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding: 20px 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: clamp(17px, 1.25vw, 18px); font-weight: 600; line-height: 1.4; color: #14161F"><span>{{ item.q }}</span><svg class="ug-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; color: #5B6170"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="ug-ans" style="padding: 0 36px 24px 0; color: #5B6170">{{ item.a }}</p>
+</details>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="padding: clamp(32px, 4vw, 56px) 0">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(24px, 2.8vw, 40px)">
+<h2 class="ug-rv" style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">Related services</h2>
+<ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: clamp(16px, 1.7vw, 24px)">
+<sc-for list="{{ related }}" as="item" hint-placeholder-count="3">
+<li class="ug-rv" style="display: flex">
+<a class="ug-card" href="{{ item.href }}" style="flex: 1; display: flex; flex-direction: column; gap: 6px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 24px; text-decoration: none; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<span style="width: 48px; height: 48px; margin-bottom: 10px; border-radius: 16px; background: #F3F1FF; color: #4F46E5; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ item.icon }}"></path></svg></span>
+<span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 19px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: #14161F">{{ item.name }}</span>
+<span style="font-size: 16px; line-height: 1.55; color: #5B6170">{{ item.line }}</span>
+</a>
+</li>
+</sc-for>
+</ul>
+</div>
+</section>
+
+<section style="padding: clamp(32px, 4vw, 56px) 0 clamp(56px, 6.2vw, 88px)">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px)">
+<div class="ug-rv" style="position: relative">
+<div class="ug-px" aria-hidden="true" style="position: absolute; left: 6%; right: 6%; top: 18%; bottom: -8%; border-radius: 48px; background: linear-gradient(90deg, #6366F1, #A78BFA 38%, #FBC2A8 72%, #7DD3FC); filter: blur(46px); opacity: 0.42"></div>
+<div style="position: relative; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 28px; padding: clamp(36px, 4.4vw, 64px) clamp(24px, 4vw, 56px); display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+<h2 style="max-width: 720px; font-weight: 700; font-size: clamp(26px, 2.8vw, 40px); line-height: 1.15; letter-spacing: -0.03em">Not sure if this is what you need?</h2>
+<p style="max-width: 560px; color: #5B6170">Tell us about your business. We'll give you a straight answer, even if the answer is that you don't need us yet.</p>
+<a class="ug-primary ug-mag" href="Contact.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 28px; background: linear-gradient(100deg, #4F46E5, #6D4AF0 55%, #7C3AED); border-radius: 999px; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 12px 28px -14px rgba(79,70,229,0.65)">Talk to an Expert</a>
+<p style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; font-size: 16px; color: #5B6170"><a href="tel:+18105840286" style="display: inline-flex; align-items: center; min-height: 44px; color: #14161F; text-decoration: none">+1 810 584 0286</a><a href="mailto:support@updatesgo.com" style="display: inline-flex; align-items: center; min-height: 44px; color: #14161F; text-decoration: none">support@updatesgo.com</a></p>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,700px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"slug":{"editor":"enum","options":["managed-compliance","managed-cybersecurity","managed-it","secure-cloud","hardware-lifecycle","soc-2","hipaa","ftc-safeguards"],"default":"managed-compliance"},"$preview":{"width":1440,"height":4800}}'>
+class Component extends DCLogic {
+renderVals() {
+const I = {
+search: 'M11 4a7 7 0 1 0 0 14 7 7 0 1 0 0-14zM20 20l-4-4',
+file: 'M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7l-4-4zM14 3v4h4M9 13h6M9 17h4',
+tool: 'M14.5 6.5a4 4 0 0 0-5.2 5.2L4 17l3 3 5.3-5.3a4 4 0 0 0 5.2-5.2l-2.5 2.5-2.5-2.5 2-3z',
+users: 'M9 5a3 3 0 1 0 0 6 3 3 0 1 0 0-6zM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5a3 3 0 0 1 0 6M18 14.5c1.8.8 3 2.7 3 5.5',
+clip: 'M9 4h6v3H9zM7 5.5H6a1 1 0 0 0-1 1V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6.5a1 1 0 0 0-1-1h-1M9 13.5l2 2 4-4',
+headset: 'M4 14v-2a8 8 0 0 1 16 0v2M4 14h2a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5zM20 14h-2a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-5z',
+eye: 'M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12zM12 9.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5z',
+bolt: 'M13 3L5 13h6l-1 8 8-10h-6l1-8z',
+shield: 'M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3zM9 12l2 2 4-4',
+mail: 'M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM3.5 8l8.5 5.5L20.5 8',
+key: 'M8 11a4 4 0 1 0 0 8 4 4 0 1 0 0-8zM11 12l8-8M16 7l3 3M13.5 9.5l2 2',
+chart: 'M4 20V10M10 20V4M16 20v-7M21 20H3',
+monitor: 'M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8 20h8M12 16v4',
+refresh: 'M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5',
+net: 'M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2',
+db: 'M12 3c3.9 0 7 1.3 7 3s-3.1 3-7 3-7-1.3-7-3 3.1-3 7-3zM5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6',
+cloud: 'M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.1 9.6 4.2 4.2 0 0 0 7 18z',
+lock: 'M7 11h10a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2zM8 11V8a4 4 0 0 1 8 0v3',
+box: 'M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9',
+truck: 'M3 7h11v9H3zM14 10h4l3 3v3h-7zM7 16.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3zM17 16.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3z',
+list: 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01',
+coin: 'M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18zM12 7v10M14.5 9.8c-.5-1-1.4-1.6-2.5-1.6-1.4 0-2.5.8-2.5 2s1 1.6 2.5 1.9 2.5.8 2.5 2-1.1 2-2.5 2c-1.1 0-2-.6-2.5-1.6',
+map: 'M9 4l6 2 5-2v14l-5 2-6-2-5 2V6l5-2zM9 4v14M15 6v14',
+cap: 'M12 4l10 5-10 5L2 9l10-5zM6 11.5V16c1.5 1.5 3.5 2 6 2s4.5-.5 6-2v-4.5',
+seal: 'M12 3l2.2 1.6 2.7-.1.8 2.6 2.2 1.6-.9 2.5.9 2.6-2.2 1.6-.8 2.6-2.7-.1L12 21l-2.2-1.6-2.7.1-.8-2.6-2.2-1.6.9-2.6-.9-2.5 2.2-1.6.8-2.6 2.7.1L12 3zM9 12l2 2 4-4',
+medical: 'M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM12 8.5v7M8.5 12h7',
+bank: 'M3 10l9-6 9 6H3zM6 10v8M10 10v8M14 10v8M18 10v8M4 20h16'
+};
+const FILES = {
+'managed-compliance': 'Service-Managed-Compliance.dc.html',
+'managed-cybersecurity': 'Service-Managed-Cybersecurity.dc.html',
+'managed-it': 'Service-Managed-IT.dc.html',
+'secure-cloud': 'Service-Secure-Cloud.dc.html',
+'hardware-lifecycle': 'Service-Hardware-Lifecycle.dc.html',
+'soc-2': 'Service-SOC-2.dc.html',
+'hipaa': 'Service-HIPAA.dc.html',
+'ftc-safeguards': 'Service-FTC-Safeguards.dc.html'
+};
+const DATA = /*JSON:services*/ [
+{
+"slug": "managed-compliance", "name": "Managed Compliance", "cat": "Compliance", "icon": "clip",
+"line": "Help meeting SOC 2, HIPAA, PCI-DSS and FTC Safeguards rules.",
+"h1": "Managed Compliance: stay on the right side of the rules",
+"promise": "We keep your business in line with the security rules that apply to you, and we handle the paperwork.",
+"summary": "What is Managed Compliance? UPDATESGO Network offers Managed Compliance for small and mid-sized US businesses that must follow security rules such as SOC 2, HIPAA, PCI-DSS or the FTC Safeguards Rule. We find the gaps, fix them with you and keep your proof up to date all year.",
+"tags": ["#Compliance", "#SOC2", "#HIPAA", "#SmallBusiness"],
+"for": "Businesses that must follow SOC 2, HIPAA, PCI-DSS or FTC Safeguards rules",
+"includes": "Gap check, policies, staff training, evidence tracking, audit support",
+"price": "Custom quote",
+"who": ["You handle card payments, health records or customer financial data.", "A client, insurer or regulator has asked for proof of your security.", "Nobody on your team has time to own compliance."],
+"problem": "Security rules are written by lawyers and auditors, not by busy owners. Most small businesses know they are supposed to comply, but not what that means day to day. The work piles up, policies go out of date and audits turn into a scramble. Meanwhile a failed audit or a lost contract can cost far more than doing it properly.",
+"day": "In the first few weeks we meet the people who know how your business really runs, read the policies you already have and look at how data moves through your systems. From that we build one list of everything that needs attention, sorted by risk. Each month after that we work through the list with you, update documents as things change and remind you when a review or training session is due. When an auditor, insurer or customer asks for proof, you point them to a tidy folder instead of starting a search. You always know what is done, what is next and who owns it.",
+"what": [
+{"t": "Gap check", "d": "We compare what you do today with what the rules ask for.", "i": "search"},
+{"t": "Policies written for you", "d": "Clear, short policies your staff will actually read.", "i": "file"},
+{"t": "Fixing the gaps", "d": "We help put the missing safeguards in place.", "i": "tool"},
+{"t": "Staff training", "d": "Simple sessions so everyone knows their part.", "i": "cap"},
+{"t": "Evidence tracking", "d": "We collect and organize the proof auditors ask for.", "i": "clip"},
+{"t": "Audit support", "d": "We sit alongside you when the auditor has questions.", "i": "headset"}
+],
+"get": ["A written gap report in plain English", "A prioritized to-do list with owners and dates", "A full set of policies tailored to your business", "An organized evidence folder ready for auditors", "Regular check-ins so nothing slips"],
+"steps": [
+{"t": "Review", "d": "We look at your current setup and the rules that apply to you."},
+{"t": "Fix", "d": "We close the gaps together, starting with the biggest risks."},
+{"t": "Maintain", "d": "We keep policies, training and evidence current through the year."}
+],
+"terms": [
+{"t": "SOC 2", "d": "A security report big companies ask their vendors for."},
+{"t": "HIPAA", "d": "The US law that protects patient health information."},
+{"t": "PCI-DSS", "d": "The security rules for any business that takes card payments."},
+{"t": "FTC Safeguards Rule", "d": "A federal rule on protecting customers' financial data."}
+],
+"faqs": [
+{"q": "Which rules apply to my business?", "a": "It depends on what data you hold and who your customers are. Card payments point to PCI-DSS, patient records to HIPAA, customer financial data to the FTC Safeguards Rule, and enterprise customers often ask for SOC 2. We confirm this with you in the first review."},
+{"q": "Do you issue the certificate or report?", "a": "No. Independent auditors or assessors do that. Our job is to get you ready, keep you ready and support you during the audit."},
+{"q": "How long does it take to get compliant?", "a": "It varies with your size and starting point. After the gap check we give you a realistic timeline in writing, so there are no surprises."},
+{"q": "Can you work with our current IT provider?", "a": "Yes. We can handle compliance on its own and coordinate with whoever runs your IT."}
+],
+"related": ["soc-2", "hipaa", "ftc-safeguards"]
+},
+{
+"slug": "managed-cybersecurity", "name": "Managed Cybersecurity", "cat": "Security", "icon": "shield",
+"line": "We watch for threats and stop them before they spread.",
+"h1": "Managed Cybersecurity: someone watching your systems",
+"promise": "We watch your computers, email and network for signs of trouble and step in before a small problem becomes a big one.",
+"summary": "What is Managed Cybersecurity? UPDATESGO Network offers Managed Cybersecurity for small and mid-sized US businesses that want protection from hackers without hiring a security team. We monitor your systems, block threats and guide you through any incident.",
+"tags": ["#Security", "#Ransomware", "#MFA", "#SmallBusiness"],
+"for": "Businesses without a dedicated security person",
+"includes": "Monitoring, threat response, device and email protection, login security",
+"price": "Custom quote",
+"who": ["You rely on email, cloud apps and laptops to run the business.", "You have no one whose job is to watch for attacks.", "You have had a scare, such as a scam email or a strange login."],
+"problem": "Most attacks do not look like the movies. They start with one convincing email, one reused password or one laptop that missed an update. Without someone watching, an intruder can sit quietly inside your systems for weeks. By the time you notice, files are locked or money has moved.",
+"day": "Day to day you will hardly notice us, and that is the point. Protection software runs quietly on each device and reports back to our team. When something looks unusual, such as a login from an unexpected place or a file behaving like a virus, we check it. Many alerts turn out to be harmless and you never hear about them. If one is real, we act first and contact you straight after, with a plain explanation of what happened and what we did. Each month you get a short report: what we saw, what we fixed and anything we think you should decide on.",
+"what": [
+{"t": "Threat monitoring", "d": "We watch for unusual activity on your devices and accounts.", "i": "eye"},
+{"t": "Fast response", "d": "When something looks wrong, we investigate and contain it.", "i": "bolt"},
+{"t": "Device protection", "d": "Security software on every laptop, desktop and server.", "i": "monitor"},
+{"t": "Email filtering", "d": "Scam and virus emails are stopped before they reach inboxes.", "i": "mail"},
+{"t": "Login security", "d": "A second login step (MFA) on the accounts that matter.", "i": "key"},
+{"t": "Regular reports", "d": "A short summary of what we saw and what we did.", "i": "chart"}
+],
+"get": ["Security tools set up and managed for you", "Alerts handled by people, not left in an inbox", "A clear plan for what happens during an incident", "Monthly plain-English reports", "Advice whenever you are unsure about something"],
+"steps": [
+{"t": "Set up", "d": "We install protection and connect your systems to our monitoring."},
+{"t": "Watch", "d": "We keep an eye on activity and deal with alerts as they come in."},
+{"t": "Improve", "d": "We review what happened each month and tighten weak spots."}
+],
+"terms": [
+{"t": "MFA", "d": "A second login step, like a code sent to your phone."},
+{"t": "Endpoint", "d": "Any device staff use: a laptop, phone or server."},
+{"t": "Phishing", "d": "A fake email that tricks you into giving up passwords or money."}
+],
+"faqs": [
+{"q": "Is antivirus not enough?", "a": "Antivirus is one useful layer. It will not stop a stolen password or a convincing scam email, and it cannot decide what to do when something odd happens. People and process fill those gaps."},
+{"q": "What hours do you monitor?", "a": "Our monitoring hours are [YOUR MONITORING HOURS]. We agree response times with you in writing before we start."},
+{"q": "What happens if we are attacked?", "a": "We contain the problem first, then work out what was affected and help you recover. You get a written summary afterwards, including how to stop it happening again."},
+{"q": "Can you work alongside our IT person?", "a": "Yes. Many clients keep their own IT and bring us in for security only. See the Security Managed plan on our pricing page."}
+],
+"related": ["managed-it", "secure-cloud", "managed-compliance"]
+},
+{
+"slug": "managed-it", "name": "Managed IT", "cat": "IT", "icon": "monitor",
+"line": "We look after your computers, network and help desk.",
+"h1": "Managed IT: your computers, network and help desk, handled",
+"promise": "We keep your technology working, so your team can get on with their jobs.",
+"summary": "What is Managed IT? UPDATESGO Network offers Managed IT for small and mid-sized US businesses that want reliable computers, a secure network and a help desk without employing a full IT department. We run day-to-day IT and build security in from the start.",
+"tags": ["#IT", "#SmallBusiness", "#Backup"],
+"for": "Businesses with no in-house IT, or a stretched one",
+"includes": "Help desk, updates, network care, backups, new-starter setup",
+"price": "Custom quote",
+"who": ["The person who 'does IT' also has another full-time job.", "Small IT problems keep interrupting your team's day.", "You are growing and need systems that grow with you."],
+"problem": "When IT is nobody's real job, updates get skipped, old accounts stay open and backups go unchecked. Each issue feels small until the day the network is down and nobody knows who to call. That day costs you far more than regular care would have.",
+"day": "Your staff get one phone number and one email address for anything that plugs in or logs on. A request might be a forgotten password, a printer that will not print or a laptop for someone starting on Monday. We fix what we can remotely, often while the person is still on the line, and arrange the rest. Behind the scenes we install updates, check backups and watch for hardware that is about to fail, so fewer problems reach your team at all. Every few months we sit down with you to review what came up, how much time it cost and what we would change next.",
+"what": [
+{"t": "Help desk", "d": "Staff contact us directly when something stops working.", "i": "headset"},
+{"t": "Updates and patches", "d": "We keep software current so known holes are closed.", "i": "refresh"},
+{"t": "Network care", "d": "Wi-Fi, firewall and internet kept healthy and secure.", "i": "net"},
+{"t": "Backup checks", "d": "We make sure your backups run and can be restored.", "i": "db"},
+{"t": "New starters and leavers", "d": "Accounts and devices set up, and shut down, properly.", "i": "users"},
+{"t": "Supplier contact", "d": "We deal with your internet, phone and software suppliers.", "i": "list"}
+],
+"get": ["A named team who knows your setup", "One place to send every IT request", "An up-to-date list of your devices and accounts", "Regular health reports", "A plan for replacing ageing equipment"],
+"steps": [
+{"t": "Take stock", "d": "We document your devices, accounts and network."},
+{"t": "Tidy up", "d": "We fix urgent issues and set sensible standards."},
+{"t": "Look after", "d": "We handle daily requests and keep everything maintained."}
+],
+"terms": [
+{"t": "Help desk", "d": "The team you contact when something stops working."},
+{"t": "Patch", "d": "A software update that fixes a security hole."},
+{"t": "Firewall", "d": "A gatekeeper between your network and the internet."}
+],
+"faqs": [
+{"q": "Do you replace our IT person?", "a": "Only if you want us to. We can run everything (Fully Managed) or share the work with your in-house IT (Co-Managed)."},
+{"q": "Do you come on site?", "a": "Most work is done remotely. On-site visits are available in [ONSITE AREA]."},
+{"q": "What are your support hours?", "a": "Our support hours are [YOUR HOURS]. Support levels (Email-only, Basic, Standard and VIP) are listed on our pricing page."},
+{"q": "Can you support Macs and PCs?", "a": "Yes, along with phones, tablets and the cloud apps your team uses every day."}
+],
+"related": ["hardware-lifecycle", "managed-cybersecurity", "secure-cloud"]
+},
+{
+"slug": "secure-cloud", "name": "Secure Cloud Setup", "cat": "Cloud", "icon": "cloud",
+"line": "Build and protect your AWS, Azure or Google Cloud safely.",
+"h1": "Secure Cloud Setup: build it right, keep it safe",
+"promise": "We set up and protect your AWS, Azure or Google Cloud so your data is safe and your bill makes sense.",
+"summary": "What is Secure Cloud Setup? UPDATESGO Network offers Secure Cloud Setup for US businesses that run on AWS, Microsoft Azure or Google Cloud. We design, review and lock down your cloud so only the right people can reach your data.",
+"tags": ["#CloudSecurity", "#Backup", "#SmallBusiness"],
+"for": "Businesses moving to the cloud, or unsure theirs is secure",
+"includes": "Design, access control, backups, activity logging, cost check",
+"price": "Custom quote",
+"who": ["You are moving systems or files into the cloud.", "Your cloud was set up quickly and never reviewed.", "A customer has asked how your cloud is secured."],
+"problem": "Cloud platforms are powerful, and easy to set up wrongly. A storage folder left open to the public, or an old staff login that still works, is all it takes. Many cloud leaks come down to a wrong setting rather than clever hacking, and they are hard to spot unless you know where to look.",
+"day": "We start by drawing a simple map of what you have in the cloud today: which services you use, who can log in and where your data sits. There is often a surprise or two on that map. We then fix the risky settings in order of importance, explaining each change before we make it. If you are new to the cloud, we plan the move with you and do it in stages, so there is always a way back. Afterwards we check in regularly, because cloud setups drift: people join and leave, new tools get added and a setting that was safe last year quietly changes.",
+"what": [
+{"t": "Secure design", "d": "A layout that keeps sensitive systems separate from the rest.", "i": "map"},
+{"t": "Access control", "d": "Each person gets only the access their job needs.", "i": "key"},
+{"t": "Safe migration", "d": "We move your data across without losing or exposing it.", "i": "truck"},
+{"t": "Backup and recovery", "d": "Copies kept safely, with a tested way to restore them.", "i": "db"},
+{"t": "Activity logging", "d": "A record of who did what, so problems can be traced.", "i": "list"},
+{"t": "Cost check", "d": "We flag services you are paying for and not using.", "i": "coin"}
+],
+"get": ["A diagram of your cloud that anyone can follow", "A list of risky settings and how we fixed them", "Clear access rules for staff and suppliers", "A tested backup and restore plan", "Ongoing reviews as your cloud changes"],
+"steps": [
+{"t": "Review", "d": "We check your current cloud, or plan a new one with you."},
+{"t": "Build and fix", "d": "We set it up properly and close any risky gaps."},
+{"t": "Keep watch", "d": "We review changes and keep settings safe over time."}
+],
+"terms": [
+{"t": "Cloud", "d": "Computers you rent online instead of owning."},
+{"t": "AWS, Azure, Google Cloud", "d": "The three biggest cloud providers."},
+{"t": "Least privilege", "d": "Giving each person only the access they need."}
+],
+"faqs": [
+{"q": "Which cloud platforms do you support?", "a": "AWS, Microsoft Azure and Google Cloud, plus everyday tools such as Microsoft 365 and Google Workspace."},
+{"q": "Is the cloud safer than our office server?", "a": "It can be, if it is set up well. The provider secures the buildings and hardware. You are still responsible for who can log in and how your data is shared."},
+{"q": "Can you move us to the cloud?", "a": "Yes. Cloud migration is available as a one-off project or as part of an ongoing plan."},
+{"q": "Will we be locked into one provider?", "a": "We recommend what fits your business and document everything, so you are free to change later."}
+],
+"related": ["managed-it", "managed-cybersecurity", "soc-2"]
+},
+{
+"slug": "hardware-lifecycle", "name": "Hardware Lifecycle (Depot)", "cat": "IT", "icon": "box",
+"line": "We buy, set up, repair and retire your devices for you.",
+"h1": "Hardware Lifecycle: devices bought, set up, repaired and retired",
+"promise": "We handle your laptops and other devices from the day they are ordered to the day they are safely wiped.",
+"summary": "What is Hardware Lifecycle (Depot)? UPDATESGO Network offers Hardware Lifecycle services for US businesses that want staff devices ready to use and safely disposed of. We buy, set up, ship, repair and retire your equipment for you.",
+"tags": ["#IT", "#SmallBusiness"],
+"for": "Businesses with remote staff or regular hiring",
+"includes": "Buying, setup, shipping, repairs, tracking, secure wiping",
+"price": "Custom quote",
+"who": ["New starters wait days for a working laptop.", "Old devices pile up in a cupboard with data still on them.", "Your team is spread across several locations."],
+"problem": "Every device goes through the same journey: bought, set up, used, repaired and eventually replaced. When nobody manages that journey, new hires lose their first week, broken laptops stall work and old machines leave the building with customer data still on the drive.",
+"day": "When you hire someone, you tell us their role and start date. We prepare a device with the right apps, accounts and security settings and deliver it to their door or desk, ready to switch on. If a laptop breaks, we repair it or send a replacement so the person is not left waiting. We keep a simple record of every device: who has it, how old it is and when it is due to be replaced, which makes budgeting easier. When a device reaches the end of its life, we collect it, wipe it properly and confirm in writing that your data is gone.",
+"what": [
+{"t": "Buying", "d": "We source the right devices for each role and budget.", "i": "coin"},
+{"t": "Setup", "d": "Each device arrives with apps, accounts and security in place.", "i": "tool"},
+{"t": "Shipping", "d": "Delivered straight to your office or your remote staff.", "i": "truck"},
+{"t": "Repairs and swaps", "d": "We fix or replace faulty devices to keep people working.", "i": "refresh"},
+{"t": "Tracking", "d": "A live list of who has what, and how old it is.", "i": "list"},
+{"t": "Secure retirement", "d": "Old devices are wiped properly before recycling or resale.", "i": "lock"}
+],
+"get": ["Ready-to-work devices for every new starter", "A current inventory of all equipment", "Written confirmation that retired devices were wiped", "A replacement schedule you can budget for", "One contact for every hardware question"],
+"steps": [
+{"t": "Plan", "d": "We agree standard devices and setups for your roles."},
+{"t": "Deliver", "d": "We prepare and ship devices as people join or need replacements."},
+{"t": "Retire", "d": "We collect, wipe and recycle equipment at the end of its life."}
+],
+"terms": [
+{"t": "Depot", "d": "A central place where devices are prepared, repaired and stored."},
+{"t": "Imaging", "d": "Loading a device with your standard apps and settings."},
+{"t": "Data wipe", "d": "Erasing a drive so files cannot be recovered."}
+],
+"faqs": [
+{"q": "Do we have to buy devices through you?", "a": "No. We can set up and manage equipment you already own or buy elsewhere."},
+{"q": "Can you ship to remote staff?", "a": "Yes, anywhere in the United States."},
+{"q": "What happens to old devices?", "a": "We wipe the data, give you written confirmation and then recycle or resell the device as agreed with you."},
+{"q": "Which brands do you supply?", "a": "We supply [HARDWARE BRANDS]."}
+],
+"related": ["managed-it", "managed-cybersecurity", "secure-cloud"]
+},
+{
+"slug": "soc-2", "name": "SOC 2 Security", "cat": "Compliance", "icon": "seal",
+"line": "Get SOC 2-ready so big clients say yes faster.",
+"h1": "SOC 2 Security: get ready for the report big clients ask for",
+"promise": "We get your business SOC 2-ready, so security questions stop slowing down your sales.",
+"summary": "What is SOC 2 Security? UPDATESGO Network offers SOC 2 readiness for US software and service companies whose customers ask for proof of security. We prepare your controls, policies and evidence so the independent audit goes smoothly.",
+"tags": ["#SOC2", "#Compliance", "#CloudSecurity"],
+"for": "SaaS and service companies selling to larger businesses",
+"includes": "Readiness check, policies, controls, evidence, audit support",
+"price": "Custom quote",
+"who": ["A prospect has sent you a long security questionnaire.", "Deals stall because you cannot show a SOC 2 report.", "You have started SOC 2 and it has taken over your team."],
+"problem": "Large customers want to know their data is safe with you before they sign. Without a SOC 2 report, every deal means another questionnaire and another delay. Doing SOC 2 alone is possible, but it pulls your best people away from the product for months.",
+"day": "SOC 2 work is mostly steady organizing, and we take most of it off your team. We run a short weekly check-in with one person on your side, agree the next few tasks and do as much of the writing and collecting as we can ourselves. Engineers are only pulled in for the changes that need them. As each safeguard goes live we save the proof straight away, so nothing has to be pieced together later. When the auditor arrives, we join the calls, find the evidence they ask for and help you answer follow-up questions. Your sales team can share progress with prospects along the way.",
+"what": [
+{"t": "Readiness check", "d": "We measure where you are against what SOC 2 expects.", "i": "search"},
+{"t": "Scope advice", "d": "We help you choose what the report should cover.", "i": "map"},
+{"t": "Policies", "d": "The written rules auditors look for, kept short and usable.", "i": "file"},
+{"t": "Controls", "d": "We help put the technical safeguards in place.", "i": "lock"},
+{"t": "Evidence", "d": "We gather and organize proof as you go, not at the last minute.", "i": "clip"},
+{"t": "Audit support", "d": "We work with your chosen auditor and answer their questions.", "i": "headset"}
+],
+"get": ["A readiness report with a clear list of gaps", "A project plan with owners and dates", "A complete policy set", "An evidence library your auditor can work from", "Help answering customer security questionnaires"],
+"steps": [
+{"t": "Assess", "d": "We run the readiness check and agree the scope."},
+{"t": "Prepare", "d": "We close gaps and build your policies and evidence."},
+{"t": "Audit", "d": "We support you while an independent auditor does the review."}
+],
+"terms": [
+{"t": "SOC 2", "d": "A security report big companies ask their vendors for."},
+{"t": "Type 1 and Type 2", "d": "Type 1 checks your setup on one day. Type 2 checks it over months."},
+{"t": "Controls", "d": "The safeguards you have in place, such as access rules."},
+{"t": "Auditor", "d": "An independent firm that reviews you and writes the report."}
+],
+"faqs": [
+{"q": "Do you issue the SOC 2 report?", "a": "No. Only an independent audit firm can. We get you ready and support you through the audit."},
+{"q": "Should we start with Type 1 or Type 2?", "a": "Type 1 is quicker and shows your setup at a point in time. Type 2 covers several months and carries more weight. We help you pick based on what your customers ask for."},
+{"q": "How long does SOC 2 take?", "a": "It depends on your starting point and the type of report. We give you a written timeline after the readiness check."},
+{"q": "Is SOC 2 required by law?", "a": "No. It is a standard customers ask for, not a legal requirement."}
+],
+"related": ["managed-compliance", "secure-cloud", "managed-cybersecurity"]
+},
+{
+"slug": "hipaa", "name": "HIPAA Security", "cat": "Compliance", "icon": "medical",
+"line": "Protect patient data and pass audits without stressing your team.",
+"h1": "HIPAA Security: protect patient data with less stress",
+"promise": "We help you protect patient information and get ready for audits, without burying your team in paperwork.",
+"summary": "What is HIPAA Security? UPDATESGO Network offers HIPAA security support for US healthcare practices and the companies that work with them. We put the required safeguards in place, train your staff and keep your documentation ready for review.",
+"tags": ["#HIPAA", "#Compliance", "#SmallBusiness"],
+"for": "Clinics, practices and their business partners",
+"includes": "Risk assessment, safeguards, training, documentation",
+"price": "Custom quote",
+"who": ["You run a clinic, practice or other healthcare business.", "You handle patient data on behalf of a healthcare client.", "You are unsure whether your current setup meets HIPAA."],
+"problem": "Patient records are among the most sensitive data there is, and the rules for protecting them are detailed. Small practices rarely have a compliance officer, so risk assessments go undone and staff are never trained. A lost laptop or a misdirected email can then turn into a reportable breach.",
+"day": "We begin with a walk-through of a normal day in your practice: how appointments are booked, where records are stored, who can open them and how information reaches labs, insurers and patients. That shows us where patient data could leak. We then fix the biggest risks first, which are often simple things like laptops that are not encrypted, shared logins or email sent to the wrong person. Staff training is short and practical, built around situations your team actually meets. Each year we repeat the risk assessment, update your documents and check that new staff and new systems have been brought into line.",
+"what": [
+{"t": "Risk assessment", "d": "The formal review HIPAA requires, done with you.", "i": "search"},
+{"t": "Technical safeguards", "d": "Encryption (scrambling data), access controls and secure email.", "i": "lock"},
+{"t": "Policies and procedures", "d": "Written rules for handling patient information.", "i": "file"},
+{"t": "Staff training", "d": "Practical sessions on privacy and spotting scams.", "i": "cap"},
+{"t": "Partner agreements", "d": "Help with the contracts HIPAA requires with your suppliers.", "i": "users"},
+{"t": "Breach plan", "d": "Clear steps to follow if patient data is exposed.", "i": "bolt"}
+],
+"get": ["A documented risk assessment", "A prioritized plan to fix what it finds", "Policies your staff can follow", "Training records for every team member", "A tidy file of proof for audits or reviews"],
+"steps": [
+{"t": "Assess", "d": "We review how patient data moves through your business."},
+{"t": "Protect", "d": "We put safeguards, policies and training in place."},
+{"t": "Maintain", "d": "We repeat reviews and keep records current each year."}
+],
+"terms": [
+{"t": "HIPAA", "d": "The US law that protects patient health information."},
+{"t": "PHI", "d": "Protected health information: anything that identifies a patient."},
+{"t": "Business associate", "d": "A supplier that handles patient data for you."},
+{"t": "Encryption", "d": "Scrambling data so only authorized people can read it."}
+],
+"faqs": [
+{"q": "Does HIPAA apply to my business?", "a": "It applies to healthcare providers, health plans and the companies that handle patient data for them. If you are unsure, we can help you work it out."},
+{"q": "Is there an official HIPAA certificate?", "a": "No. There is no government-issued HIPAA certification. What matters is that the required safeguards are in place and documented."},
+{"q": "What happens if patient data is exposed?", "a": "HIPAA sets out who must be told and by when. We help you follow those steps and reduce the chance of it happening again."},
+{"q": "Can you train our staff?", "a": "Yes. Training is included and we keep a record of who has completed it."}
+],
+"related": ["managed-compliance", "managed-cybersecurity", "managed-it"]
+},
+{
+"slug": "ftc-safeguards", "name": "FTC Safeguards Rule", "cat": "Compliance", "icon": "bank",
+"line": "Protect customer data (dealerships, lenders, tax firms) and stay compliant.",
+"h1": "FTC Safeguards Rule: protect customer data and stay compliant",
+"promise": "We help dealerships, lenders and tax firms meet the FTC Safeguards Rule and protect their customers' financial information.",
+"summary": "What is the FTC Safeguards Rule service? UPDATESGO Network offers FTC Safeguards Rule support for US businesses that handle customer financial data, such as car dealerships, lenders and tax preparers. We build the written security program the rule requires and help you keep it running.",
+"tags": ["#Compliance", "#SmallBusiness", "#MFA"],
+"for": "Dealerships, lenders, tax firms and similar businesses",
+"includes": "Risk assessment, security program, safeguards, training, testing",
+"price": "Custom quote",
+"who": ["You arrange loans, leases or financing for customers.", "You prepare taxes or handle customers' financial records.", "You have heard about the rule but have not acted on it yet."],
+"problem": "The FTC Safeguards Rule covers many businesses that do not think of themselves as financial firms. It asks for a written security program, a named person in charge, regular risk assessments and specific protections for customer data. For a busy dealership or tax office, that is a lot to take on alone.",
+"day": "We start by listing every place customer financial information lives in your business: the dealer or loan system, email, paper files, scanners and backups. From that we write your security program in plain language, so your managers can actually follow it. We help you choose who will be the named person in charge and support them in the role. Then we work through the protections the rule expects, such as a second login step and encryption, at a pace your team can manage. Each year we test the safeguards, refresh staff training and prepare the written report for your owners or board.",
+"what": [
+{"t": "Risk assessment", "d": "A written review of where customer data could be exposed.", "i": "search"},
+{"t": "Security program", "d": "The documented plan the rule asks every business to have.", "i": "file"},
+{"t": "Access and encryption", "d": "Limits on who sees customer data, and scrambling it for safety.", "i": "lock"},
+{"t": "Login protection", "d": "A second login step (MFA) on systems holding customer data.", "i": "key"},
+{"t": "Staff training", "d": "Short sessions so employees handle data correctly.", "i": "cap"},
+{"t": "Testing and reporting", "d": "Regular checks, plus the reports the rule expects.", "i": "chart"}
+],
+"get": ["A written information security program", "A documented risk assessment", "An incident response plan", "Training records for your staff", "Reports ready for your owners or board"],
+"steps": [
+{"t": "Assess", "d": "We map the customer data you hold and the risks to it."},
+{"t": "Build", "d": "We write your security program and add the safeguards."},
+{"t": "Run", "d": "We test, train and report so the program stays alive."}
+],
+"terms": [
+{"t": "FTC", "d": "The Federal Trade Commission, a US consumer protection agency."},
+{"t": "Safeguards Rule", "d": "A federal rule on protecting customers' financial data."},
+{"t": "Qualified Individual", "d": "The person named as responsible for your security program."},
+{"t": "MFA", "d": "A second login step, like a code sent to your phone."}
+],
+"faqs": [
+{"q": "Does the rule apply to my business?", "a": "It covers many businesses that handle consumer financial information, including car dealerships that arrange financing, lenders and tax preparers. We can help you confirm whether you are covered."},
+{"q": "Do we need a dedicated security officer?", "a": "The rule asks you to name a Qualified Individual to oversee your program. That can be someone on your team or an outside provider working under your direction."},
+{"q": "What if we already have an IT provider?", "a": "We can work alongside them. They keep running your systems while we handle the program, documentation and testing."},
+{"q": "Is this a one-time project?", "a": "No. The rule expects ongoing assessment, testing and training, so we stay involved after the initial setup."}
+],
+"related": ["managed-compliance", "managed-cybersecurity", "hipaa"]
+}
+] /*END:services*/;
+const slug = String(this.props.slug ?? 'managed-compliance');
+const s = DATA.find((x) => x.slug === slug) || DATA[0];
+const rule = (i) => (i === 0 ? '0' : '1px solid #ECE8E1');
+return {
+s: s,
+icon: I[s.icon],
+illo: 'Illustration for ' + s.name,
+chipA: s.what[0].t,
+chipB: s.what[3].t,
+faqTitle: 'Common questions about ' + s.name,
+tags: s.tags.map((t) => ({ t: t })),
+facts: [
+{ k: 'Who it is for', v: s.for },
+{ k: 'What is included', v: s.includes },
+{ k: 'Price', v: s.price },
+{ k: 'How to start', v: 'Book a free security check' }
+],
+who: s.who.map((t) => ({ t: t })),
+what: s.what.map((w) => ({ t: w.t, d: w.d, icon: I[w.i] })),
+get: s.get.map((t, i) => ({ t: t, rule: rule(i) })),
+steps: s.steps.map((st, i) => ({ n: String(i + 1), t: st.t, d: st.d })),
+terms: s.terms,
+faqs: s.faqs.map((f, i) => ({ q: f.q, a: f.a, rule: rule(i) })),
+related: s.related.map((r) => {
+const o = DATA.find((x) => x.slug === r) || DATA[0];
+return { name: o.name, line: o.line, href: FILES[o.slug], icon: I[o.icon] };
+})
+};
+}
+}
+</script>
+</body>
+</html>

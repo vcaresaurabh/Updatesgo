@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Plans and Pricing | UPDATESGO Network</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FAF8F5;-webkit-font-smoothing:antialiased}
+a{color:#4F46E5}a:hover{color:#3730A3}
+.ug :focus-visible{outline:2px solid #4F46E5;outline-offset:3px}
+.ug h1,.ug h2,.ug h3{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#14161F;text-wrap:balance}
+.ug p,.ug ul,.ug ol,.ug figure,.ug blockquote,.ug dl,.ug dd{margin:0}
+.ug ul,.ug ol{padding:0;list-style:none}
+.ug section[id]{scroll-margin-top:96px}
+.ug-gt{background:linear-gradient(90deg,#6366F1,#A78BFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+</style>
+</helmet>
+<div class="ug" style="position: relative; min-height: 100vh; padding-top: 76px; overflow-x: clip; background: #FAF8F5; color: #14161F; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.6">
+<dc-import name="Header" current="pricing" hint-size="100%,76px"></dc-import>
+<main>
+
+<section style="position: relative">
+<div class="ug-px" aria-hidden="true" style="position: absolute; right: 4%; top: 0; width: min(420px, 60%); aspect-ratio: 1.4; border-radius: 50%; background: linear-gradient(120deg, #6366F1, #A78BFA 45%, #FBC2A8); opacity: 0.24; filter: blur(70px)"></div>
+<div style="position: relative; max-width: 1264px; margin: 0 auto; padding: 20px clamp(20px, 4vw, 32px) clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: clamp(20px, 2.2vw, 32px)">
+<nav aria-label="Breadcrumb">
+<ol style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; color: #5B6170">
+<li><a href="Main.dc.html" style="color: #5B6170">Home</a></li>
+<li aria-hidden="true">/</li>
+<li aria-current="page" style="color: #14161F">Pricing</li>
+</ol>
+</nav>
+<div class="ug-rv" style="display: flex; flex-direction: column; gap: 16px">
+<h1 style="max-width: 820px; font-weight: 800; font-size: clamp(34px, 3.8vw, 56px); line-height: 1.06; letter-spacing: -0.035em">Plans and pricing, in plain numbers</h1>
+<p style="max-width: 640px; font-size: clamp(17px, 1.25vw, 18px); color: #5B6170">One-time checks have set prices. Ongoing protection is quoted for your business, so you only pay for what you need.</p>
+</div>
+</div>
+</section>
+
+<section id="assessments" style="padding: clamp(24px, 3vw, 40px) 0 clamp(32px, 4vw, 56px)">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(24px, 2.8vw, 40px)">
+<div class="ug-rv" style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">One-time security assessments</h2>
+<p style="max-width: 620px; color: #5B6170">A fixed piece of work with a written result. No contract afterwards.</p>
+</div>
+<ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: clamp(16px, 1.7vw, 24px)">
+<sc-for list="{{ checks }}" as="c" hint-placeholder-count="3">
+<li class="ug-card ug-rv" style="display: flex; flex-direction: column; gap: 20px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: clamp(24px, 2.3vw, 32px); box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="font-size: 22px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em">{{ c.name }}</h3>
+<p style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -0.03em; color: #14161F">{{ c.price }}</p>
+<p style="color: #5B6170">{{ c.line }}</p>
+</div>
+<div style="padding-top: 20px; border-top: 1px solid #ECE8E1; display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 14px; font-weight: 700; color: #4F46E5">What's included</p>
+<ul style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{ c.inc }}" as="x" hint-placeholder-count="5">
+<li style="display: flex; align-items: flex-start; gap: 10px; font-size: 16px; line-height: 1.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px; color: #4F46E5"><path d="M5 12l4.5 4.5L19 7"></path></svg><span>{{ x.t }}<span style="color: #5B6170">{{ x.n }}</span></span></li>
+</sc-for>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 14px; font-weight: 700; color: #4F46E5">You receive</p>
+<ul style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ c.out }}" as="x" hint-placeholder-count="5">
+<li style="padding: 6px 12px; background: #FAF8F5; border: 1px solid #ECE8E1; border-radius: 999px; font-size: 14px; line-height: 1.4; color: #14161F">{{ x.t }}</li>
+</sc-for>
+</ul>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 4px">
+<a class="ug-primary ug-mag" href="Contact.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; background: linear-gradient(100deg, #4F46E5, #6D4AF0 55%, #7C3AED); border-radius: 999px; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none; box-shadow: 0 12px 28px -14px rgba(79,70,229,0.65)">Request this assessment</a>
+<a href="{{ c.href }}" style="display: flex; align-items: center; justify-content: center; min-height: 44px; font-size: 15px; font-weight: 600; color: #4F46E5; text-decoration: none">Read the full details</a>
+</div>
+</li>
+</sc-for>
+</ul>
+</div>
+</section>
+
+<section id="plans" style="padding: clamp(32px, 4vw, 56px) 0">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(24px, 2.8vw, 40px)">
+<div class="ug-rv" style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">Ongoing protection plans</h2>
+<p style="max-width: 620px; color: #5B6170">Priced by quote, because a five-person office and a fifty-person firm need different things.</p>
+</div>
+<ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: clamp(14px, 1.4vw, 20px)">
+<sc-for list="{{ plans }}" as="p" hint-placeholder-count="4">
+<li class="ug-card ug-rv" style="display: flex; flex-direction: column; gap: 16px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 24px; box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h3 style="font-size: 21px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em">{{ p.name }}</h3>
+<p style="font-size: 16px; line-height: 1.5; color: #5B6170">{{ p.line }}</p>
+</div>
+<ul style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{ p.inc }}" as="x" hint-placeholder-count="5">
+<li style="display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px; color: #4F46E5"><path d="M5 12l4.5 4.5L19 7"></path></svg><span>{{ x.t }}<span style="color: #5B6170">{{ x.n }}</span></span></li>
+</sc-for>
+</ul>
+<p style="font-size: 14px; line-height: 1.5; color: #5B6170">{{ p.note }}</p>
+<a class="ug-outline ug-mag" href="Contact.dc.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; background: #FFFFFF; border: 1px solid #CFC9BE; border-radius: 999px; color: #14161F; font-size: 15px; font-weight: 600; text-decoration: none">Get a Quote</a>
+</li>
+</sc-for>
+</ul>
+<ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: clamp(14px, 1.4vw, 20px)">
+<li class="ug-rv" style="display: flex; flex-direction: column; gap: 6px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 20px; padding: 20px 24px">
+<h3 style="font-size: 18px; font-weight: 700; line-height: 1.3">Ad-hoc support (no contract)</h3>
+<p style="font-size: 16px; color: #5B6170">Need help once in a while? Call us when something comes up and pay only for that job.</p>
+</li>
+<li class="ug-rv ug-s1" style="display: flex; flex-direction: column; gap: 6px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 20px; padding: 20px 24px">
+<h3 style="font-size: 18px; font-weight: 700; line-height: 1.3">One-off projects</h3>
+<p style="font-size: 16px; color: #5B6170">Cloud migration, firewall upgrade, MFA rollout (adding a second login step), compliance gap analysis and remote-work setup.</p>
+</li>
+</ul>
+</div>
+</section>
+
+<section id="compare" style="padding: clamp(32px, 4vw, 56px) 0">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(24px, 2.8vw, 40px)">
+<h2 class="ug-rv" style="font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; letter-spacing: -0.03em">Compare the plans</h2>
+<div class="ug-rv ug-s1" style="background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; overflow-x: auto">
+<table style="width: 100%; min-width: 640px; border-collapse: collapse; font-size: 16px; line-height: 1.45">
+<thead>
+<tr>
+<th scope="col" style="padding: 18px 24px; text-align: left; font-size: 14px; font-weight: 600; color: #5B6170">What's covered</th>
+<th scope="col" style="padding: 18px 16px; text-align: center; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 16px; font-weight: 700">Fully Managed</th>
+<th scope="col" style="padding: 18px 16px; text-align: center; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 16px; font-weight: 700">Security Managed</th>
+<th scope="col" style="padding: 18px 16px; text-align: center; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 16px; font-weight: 700">Co-Managed</th>
+</tr>
+</thead>
+<tbody>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="10">
+<tr style="border-top: 1px solid #ECE8E1">
+<th scope="row" style="padding: 14px 24px; text-align: left; font-weight: 500; color: #14161F">{{ r.label }}</th>
+<td style="padding: 14px 16px; text-align: center; color: {{ r.fc }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{ r.ft }}"><path d="{{ r.fd }}"></path></svg></td>
+<td style="padding: 14px 16px; text-align: center; color: {{ r.sc }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{ r.st }}"><path d="{{ r.sd }}"></path></svg></td>
+<td style="padding: 14px 16px; text-align: center; color: {{ r.cc }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{ r.ct }}"><path d="{{ r.cd }}"></path></svg></td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<p class="ug-rv" style="font-size: 15px; color: #5B6170">Tools and brands we use: [TOOLS AND VENDORS WE USE]</p>
+</div>
+</section>
+
+<section style="padding: clamp(32px, 4vw, 56px) 0 clamp(56px, 6.2vw, 88px)">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px)">
+<div class="ug-rv" style="position: relative">
+<div class="ug-px" aria-hidden="true" style="position: absolute; left: 6%; right: 6%; top: 18%; bottom: -8%; border-radius: 48px; background: linear-gradient(90deg, #6366F1, #A78BFA 38%, #FBC2A8 72%, #7DD3FC); filter: blur(46px); opacity: 0.42"></div>
+<div style="position: relative; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 28px; padding: clamp(36px, 4.4vw, 64px) clamp(24px, 4vw, 56px); display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+<h2 style="max-width: 720px; font-weight: 700; font-size: clamp(26px, 2.8vw, 40px); line-height: 1.15; letter-spacing: -0.03em">Want a number for your business?</h2>
+<p style="max-width: 560px; color: #5B6170">Tell us how many people and devices you have. We'll send a clear quote with no hidden extras.</p>
+<a class="ug-primary ug-mag" href="Contact.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 28px; background: linear-gradient(100deg, #4F46E5, #6D4AF0 55%, #7C3AED); border-radius: 999px; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 12px 28px -14px rgba(79,70,229,0.65)">Get a Quote</a>
+<p style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; font-size: 16px"><a href="tel:+18105840286" style="display: inline-flex; align-items: center; min-height: 44px; color: #14161F; text-decoration: none">+1 810 584 0286</a><a href="mailto:support@updatesgo.com" style="display: inline-flex; align-items: center; min-height: 44px; color: #14161F; text-decoration: none">support@updatesgo.com</a></p>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,700px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5400}}'>
+class Component extends DCLogic {
+renderVals() {
+const li = (t, n) => ({ t: t, n: n ? ' (' + n + ')' : '' });
+const YES = 'M5 12l4.5 4.5L19 7';
+const NO = 'M8 12h8';
+const cell = (on) => ({ d: on ? YES : NO, c: on ? '#4F46E5' : '#8A8F9C', t: on ? 'Included' : 'Not included' });
+const row = (label, f, s, c) => {
+const a = cell(f);
+const b = cell(s);
+const d = cell(c);
+return { label: label, fd: a.d, fc: a.c, ft: a.t, sd: b.d, sc: b.c, st: b.t, cd: d.d, cc: d.c, ct: d.t };
+};
+return {
+checks: [
+{ name: 'Ransomware & Resiliency Assessment', price: '$6,500', href: 'Assessment-Ransomware-Readiness.dc.html',
+line: 'Checks how well you can spot, stop and recover from a ransomware attack.',
+inc: [li('Backup and restore testing'), li('Recovery-time targets', 'how fast you need to be back up'), li('Detection and containment review', 'spotting and stopping an attack'), li('Login and access controls'), li('Response playbook review', 'your step-by-step plan'), li('Business continuity check', 'keeping work going')],
+out: [li('Executive summary'), li('Technical findings'), li('Recovery scorecard'), li('Updated playbooks'), li('Fix-it roadmap'), li('Optional retest')] },
+{ name: 'Web Penetration Test', price: '$2,500', href: 'Assessment-Web-Penetration-Test.dc.html',
+line: 'We safely try to break into your website, apps and APIs the way a hacker would.',
+inc: [li('OWASP Top 10 checks', 'the ten most common website weaknesses'), li('API security', 'the connections between your apps'), li('Login and session security'), li('Access controls', 'who can see what'), li('Business-logic abuse', 'misusing features in ways you did not intend'), li('Third-party and misconfiguration risks'), li('Authenticated testing', 'testing while logged in')],
+out: [li('Executive summary'), li('Technical report'), li('Fix guidance'), li('Safe proof-of-concept demos'), li('Retest option')] },
+{ name: 'Tabletop Exercise', price: 'Custom quote', href: 'Assessment-Tabletop-Exercise.dc.html',
+line: 'A guided practice run of a cyber attack, tailored to your business. We reply within one business day.',
+inc: [li('A scenario built around your business'), li('A guided session with your team'), li('Decision points for leaders, IT and staff'), li('No real systems are touched')],
+out: [li('Session summary'), li('What worked well'), li('Gaps to fix'), li('Plan updates')] }
+],
+plans: [
+{ name: 'Fully Managed', line: 'We run all your IT and security.', note: 'Support levels: Email-only, Basic, Standard or VIP.',
+inc: [li('Help desk'), li('Monitoring'), li('Endpoint protection', 'laptops, phones and servers'), li('Email security'), li('Network and firewall'), li('Cloud management'), li('Backup and disaster recovery')] },
+{ name: 'Security Managed', line: 'Security only, alongside your existing IT team.', note: 'Works with the IT provider you already have.',
+inc: [li('Threat detection and response'), li('Endpoint monitoring', 'watching every device'), li('Managed security operations'), li('Email filtering'), li('MFA management', 'the second login step')] },
+{ name: 'Co-Managed', line: 'We share the work with your in-house IT.', note: 'You keep control. We fill the gaps.',
+inc: [li('Microsoft 365 security and backup'), li('Email filtering'), li('Firewall management'), li('Cloud and identity', 'AWS, Azure, GCP, MFA and data-loss protection')] },
+{ name: 'Compliance Add-on', line: 'For Fully Managed or Security Managed plans.', note: 'Added to a plan, not sold on its own.',
+inc: [li('vCISO guidance', 'a part-time security chief'), li('Risk management'), li('Audit management'), li('Vendor risk checks', 'reviewing your suppliers')] }
+],
+rows: [
+row('Help desk', true, false, false),
+row('System monitoring', true, true, false),
+row('Device protection and monitoring', true, true, false),
+row('Threat detection and response', true, true, false),
+row('Managed security operations', true, true, false),
+row('Email security and filtering', true, true, true),
+row('MFA management (second login step)', true, true, true),
+row('Network and firewall management', true, false, true),
+row('Cloud management and identity', true, false, true),
+row('Microsoft 365 security and backup', true, false, true),
+row('Backup and disaster recovery', true, false, false),
+row('Compliance Add-on available', true, true, false)
+]
+};
+}
+}
+</script>
+</body>
+</html>

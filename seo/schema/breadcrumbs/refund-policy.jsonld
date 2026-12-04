@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://updatesgo.network/refund-policy#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://updatesgo.network/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Refund Policy",
+      "item": "https://updatesgo.network/refund-policy"
+    }
+  ]
+}

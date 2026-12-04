@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://updatesgo.network/services/ftc-safeguards#service",
+  "name": "FTC Safeguards Rule",
+  "serviceType": "FTC Safeguards Rule",
+  "description": "What is the FTC Safeguards Rule service? UPDATESGO Network offers FTC Safeguards Rule support for US businesses that handle customer financial data, such as car dealerships, lenders and tax preparers. We build the written security program the rule requires and help you keep it running.",
+  "url": "https://updatesgo.network/services/ftc-safeguards",
+  "provider": {
+    "@id": "https://updatesgo.network/#organization",
+    "@type": "Organization",
+    "name": "UPDATESGO Network"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "US"
+  },
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Dealerships, lenders, tax firms and similar businesses"
+  }
+}
+
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://updatesgo.network/services/ftc-safeguards#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does the rule apply to my business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It covers many businesses that handle consumer financial information, including car dealerships that arrange financing, lenders and tax preparers. We can help you confirm whether you are covered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need a dedicated security officer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The rule asks you to name a Qualified Individual to oversee your program. That can be someone on your team or an outside provider working under your direction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if we already have an IT provider?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We can work alongside them. They keep running your systems while we handle the program, documentation and testing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this a one-time project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The rule expects ongoing assessment, testing and training, so we stay involved after the initial setup."
+      }
+    }
+  ]
+}
+
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://updatesgo.network/services/ftc-safeguards#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://updatesgo.network/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Services",
+      "item": "https://updatesgo.network/services"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "FTC Safeguards Rule",
+      "item": "https://updatesgo.network/services/ftc-safeguards"
+    }
+  ]
+}

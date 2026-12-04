@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UPDATESGO Network site header</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FAF8F5;-webkit-font-smoothing:antialiased}
+a{color:#4F46E5}a:hover{color:#3730A3}
+.ug :focus-visible{outline:2px solid #4F46E5;outline-offset:3px}
+.ug h1,.ug h2,.ug h3{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#14161F;text-wrap:balance}
+.ug p,.ug ul,.ug ol,.ug figure,.ug blockquote{margin:0}
+.ug ul,.ug ol{padding:0;list-style:none}
+.ug summary{list-style:none;cursor:pointer}
+.ug summary::-webkit-details-marker{display:none}
+.ug ::placeholder{color:#6B7180;opacity:1}
+.ug section[id]{scroll-margin-top:96px}
+.ug-gt{background:linear-gradient(90deg,#6366F1,#A78BFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+.ug-header{transition:background-color .5s ease,box-shadow .5s ease,border-color .5s ease}
+.ug-header.is-scrolled{background-color:rgba(250,248,245,.72)!important;-webkit-backdrop-filter:saturate(1.5) blur(16px);backdrop-filter:saturate(1.5) blur(16px);border-bottom-color:#ECE8E1!important;box-shadow:0 10px 30px -22px rgba(20,22,31,.35)}
+.ug-progress{transform:scaleX(var(--sp,0))!important}
+.ug-menuitem{transition:background-color .4s ease}
+.ug-px{translate:0 var(--py,0px)}
+.ug-par{transform:translate3d(calc(var(--mx,0)*var(--d,10px)),calc(var(--my,0)*var(--d,10px)),0);transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.ug-d1{--d:8px}.ug-d2{--d:14px}.ug-d3{--d:20px}.ug-dn{--d:-12px}
+@keyframes ugDrift{
+0%,100%{translate:0 0}
+50%{translate:0 -16px}
+}
+@keyframes ugDrift2{
+0%,100%{translate:0 0}
+50%{translate:12px 12px}
+}
+.ug-drift{animation:ugDrift 12s ease-in-out infinite}
+.ug-drift2{animation:ugDrift2 15s ease-in-out infinite}
+.ug-float{animation:ugDrift 8s ease-in-out infinite}
+.ug-float2{animation:ugDrift 9s ease-in-out -3s infinite}
+.ug-float3{animation:ugDrift 10s ease-in-out -6s infinite}
+@keyframes ugPulse{
+0%,100%{opacity:.35;scale:1}
+50%{opacity:1;scale:1.6}
+}
+.ug-node{transform-box:fill-box;transform-origin:center;animation:ugPulse 3.6s ease-in-out infinite}
+.ug-node2{animation-delay:-1.2s}
+.ug-node3{animation-delay:-2.4s}
+.ug-glow{left:var(--gx,50%)!important;top:var(--gy,50%)!important;transition:opacity .6s ease}
+.ug-card{position:relative;isolation:isolate}
+.ug-card::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(280px circle at var(--cx,50%) var(--cy,50%),rgba(167,139,250,.16),transparent 70%);opacity:0;transition:opacity .6s ease;pointer-events:none}
+.ug-card::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(135deg,#6366F1,#A78BFA 40%,#FBC2A8 75%,#7DD3FC);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .6s ease;pointer-events:none}
+.ug-card,.ug-mag{transition:transform .6s cubic-bezier(.22,1,.36,1),box-shadow .6s ease,border-color .5s ease}
+.ug-mag{transform:translate(var(--bx,0px),var(--by,0px))}
+.ug-primary{position:relative;overflow:hidden}
+.ug-primary::after{content:"";position:absolute;top:0;bottom:0;left:-45%;width:36%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg);animation:ugShine 6s ease-in-out infinite;pointer-events:none}
+@keyframes ugShine{
+0%,55%{left:-45%}
+100%{left:125%}
+}
+@media (hover:hover){
+.ug-card:hover{transform:perspective(1000px) translateY(-4px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));box-shadow:0 2px 4px rgba(20,22,31,.04),0 30px 50px -26px rgba(79,70,229,.3)!important}
+.ug-card:hover::before,.ug-card:hover::after{opacity:1}
+.ug-primary:hover{box-shadow:0 16px 32px -12px rgba(79,70,229,.6)!important}
+.ug-outline:hover{border-color:#14161F!important}
+.ug-navlink:hover{color:#14161F!important}
+.ug-menuitem:hover{background-color:#F6F3EE}
+.ug-hero:hover .ug-glow{opacity:1!important}
+}
+.ug.js .ug-rv{opacity:0;translate:0 24px;transition:opacity .8s ease var(--dl,0ms),translate .8s cubic-bezier(.22,1,.36,1) var(--dl,0ms),transform .6s cubic-bezier(.22,1,.36,1),box-shadow .6s ease}
+.ug.js .ug-rv.is-in{opacity:1;translate:0 0}
+.ug-s1{--dl:90ms}.ug-s2{--dl:180ms}.ug-s3{--dl:270ms}.ug-s4{--dl:360ms}.ug-s5{--dl:450ms}
+.ug.js .ug-draw{scale:0 1;transition:scale 1.6s cubic-bezier(.22,1,.36,1) .3s}
+.ug.js .ug-drawv{scale:1 0;transition:scale 1.6s cubic-bezier(.22,1,.36,1) .3s}
+.ug.js .ug-io.is-in .ug-draw,.ug.js .ug-io.is-in .ug-drawv{scale:1 1}
+.ug-mask{-webkit-mask-image:radial-gradient(closest-side,#000 30%,transparent);mask-image:radial-gradient(closest-side,#000 30%,transparent)}
+.ug-mask-l{-webkit-mask-image:linear-gradient(90deg,#000,transparent);mask-image:linear-gradient(90deg,#000,transparent)}
+.ug-mask-r{-webkit-mask-image:linear-gradient(270deg,#000,transparent);mask-image:linear-gradient(270deg,#000,transparent)}
+.ug-edge{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.ug-track{scrollbar-width:none}
+.ug-track::-webkit-scrollbar{display:none}
+.ug-chev{transition:rotate .5s cubic-bezier(.22,1,.36,1)}
+.ug details[open]>summary .ug-chev{rotate:180deg}
+@keyframes ugOpen{
+from{opacity:0;translate:0 -6px}
+to{opacity:1;translate:0 0}
+}
+.ug details[open]>.ug-ans{animation:ugOpen .5s ease both}
+.ug-pop{animation:ugOpen .4s cubic-bezier(.22,1,.36,1) both}
+.ug-tip .ug-tipbox{translate:-50% 4px;transition:opacity .4s ease,translate .4s ease}
+.ug-tip:hover .ug-tipbox,.ug-tip:focus .ug-tipbox{opacity:1!important;translate:-50% 0}
+.ug-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.ug-line-v{display:none}
+@media (max-width:859px){
+.ug-steps{grid-template-columns:minmax(0,1fr);gap:32px}
+.ug-step{flex-direction:row!important;align-items:flex-start!important;text-align:left!important}
+.ug-line-h,.ug-arrows{display:none!important}
+.ug-line-v{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.ug *,.ug *::before,.ug *::after{animation:none!important;transition:none!important}
+.ug-par,.ug-mag,.ug-card:hover{transform:none!important}
+.ug-px{translate:none!important}
+}
+</style>
+</helmet>
+<header class="ug ug-header" style="position: fixed; left: 0; top: 0; right: 0; z-index: 30; background-color: #FAF8F5; border-bottom: 1px solid transparent; color: #14161F; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.6">
+<div class="ug-progress" aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; height: 3px; transform: scaleX(0); transform-origin: 0 50%; background: linear-gradient(90deg, #6366F1, #A78BFA, #FBC2A8, #7DD3FC)"></div>
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="Main.dc.html" aria-label="UPDATESGO Network home" style="display: flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; color: #14161F">
+<svg width="28" height="32" viewBox="0 0 28 32" fill="none" aria-hidden="true">
+<defs><linearGradient id="ugH1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"></stop><stop offset="0.6" stop-color="#A78BFA"></stop><stop offset="1" stop-color="#FBC2A8"></stop></linearGradient></defs>
+<path d="M14 2c3.2 2.2 6.6 3.2 9.6 3.4A2.4 2.4 0 0 1 26 7.8v7.7c0 6.9-4.6 11.6-11.1 14.2a2.4 2.4 0 0 1-1.8 0C6.6 27.1 2 22.4 2 15.5V7.8a2.4 2.4 0 0 1 2.4-2.4C7.4 5.2 10.8 4.2 14 2z" fill="url(#ugH1) #8B7CF6"></path>
+<path d="M9.2 15.8l3.4 3.4 6.4-7" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span style="display: flex; align-items: baseline; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 19px; letter-spacing: -0.01em">
+<span style="font-weight: 800; color: #14161F">UPDATESGO</span><span class="ug-gt" style="font-weight: 500; color: #6366F1">.network</span>
+</span>
+</a>
+<sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; gap: 16px">
+<nav aria-label="Primary" style="display: flex; align-items: center; gap: 2px">
+<div onMouseEnter="{{ openMega }}" onMouseLeave="{{ closeMega }}" style="position: relative">
+<button type="button" class="ug-navlink" aria-expanded="{{ megaOpen }}" onClick="{{ toggleMega }}" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; background: none; border: 0; font-family: inherit; font-size: 15px; font-weight: {{ servicesWeight }}; color: {{ servicesColor }}; cursor: pointer; white-space: nowrap">Services<svg class="ug-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+<sc-if value="{{ megaOpen }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 50%; top: 100%; translate: -50% 0; z-index: 5; width: min(720px, calc(100vw - 32px)); padding-top: 10px">
+<div class="ug-pop" style="background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 14px; box-shadow: 0 32px 64px -28px rgba(20,22,31,0.3); display: flex; flex-direction: column; gap: 8px">
+<ul style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px">
+<sc-for list="{{ services }}" as="item" hint-placeholder-count="8">
+<li><a class="ug-menuitem" href="{{ item.href }}" style="display: flex; flex-direction: column; gap: 2px; min-height: 44px; padding: 10px 14px; border-radius: 14px; text-decoration: none"><span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 16px; font-weight: 700; line-height: 1.35; color: #14161F">{{ item.name }}</span><span style="font-size: 14px; line-height: 1.45; color: #5B6170">{{ item.line }}</span></a></li>
+</sc-for>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 8px 14px 2px; border-top: 1px solid #ECE8E1">
+<a href="Services.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; color: #4F46E5; text-decoration: none">See all services</a>
+<a href="Pricing.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; color: #4F46E5; text-decoration: none">One-time security assessments</a>
+</div>
+</div>
+</div>
+</sc-if>
+</div>
+<sc-for list="{{ links }}" as="item" hint-placeholder-count="5">
+<a class="ug-navlink" href="{{ item.href }}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; font-weight: {{ item.weight }}; color: {{ item.color }}; text-decoration: none; white-space: nowrap">{{ item.label }}</a>
+</sc-for>
+</nav>
+<a class="ug-primary ug-mag" href="Contact.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px; background: linear-gradient(100deg, #4F46E5, #6D4AF0 55%, #7C3AED); border-radius: 999px; color: #FFFFFF; font-size: 15px; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 10px 24px -14px rgba(79,70,229,0.6)">Free Security Check</a>
+</div>
+</sc-if>
+<sc-if value="{{ compact }}" hint-placeholder-val="{{ false }}">
+<button type="button" aria-label="Menu" aria-expanded="{{ menuOpen }}" onClick="{{ toggleMenu }}" style="flex: none; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 14px; color: #14161F; cursor: pointer">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
+</button>
+</sc-if>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<nav class="ug-pop" aria-label="Mobile" style="position: absolute; left: 12px; right: 12px; top: 100%; display: flex; flex-direction: column; padding: 8px 20px 20px; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; box-shadow: 0 24px 48px -24px rgba(20,22,31,0.25)">
+<a href="Services.dc.html" style="display: flex; align-items: center; min-height: 52px; border-bottom: 1px solid #ECE8E1; font-size: 17px; font-weight: 500; color: #14161F; text-decoration: none">Services</a>
+<sc-for list="{{ links }}" as="item" hint-placeholder-count="5">
+<a href="{{ item.href }}" style="display: flex; align-items: center; min-height: 52px; border-bottom: 1px solid #ECE8E1; font-size: 17px; font-weight: 500; color: #14161F; text-decoration: none">{{ item.label }}</a>
+</sc-for>
+<a class="ug-primary" href="Contact.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 16px; padding: 0 20px; background: linear-gradient(100deg, #4F46E5, #6D4AF0 55%, #7C3AED); border-radius: 999px; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">Free Security Check</a>
+</nav>
+</sc-if>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"current":{"editor":null,"tsType":"string"},"compact":{"editor":null,"tsType":"boolean"},"$preview":{"width":1440,"height":520}}'>
+class Component extends DCLogic {
+componentDidMount() {
+this.tries = 0;
+this.safeBoot();
+}
+componentWillUnmount() {
+this.gone = true;
+try {
+(this.offs || []).forEach((fn) => fn());
+} catch (err) { }
+this.offs = [];
+}
+safeBoot() {
+try {
+this.boot();
+} catch (err) { }
+}
+boot() {
+if (this.gone || this.booted) return;
+const root = document.querySelector('.ug');
+if (!root) {
+this.tries += 1;
+if (this.tries < 20) window.setTimeout(() => this.safeBoot(), 150);
+return;
+}
+this.booted = true;
+const offs = [];
+this.offs = offs;
+const on = (t, ev, fn, opt) => {
+t.addEventListener(ev, fn, opt);
+offs.push(() => t.removeEventListener(ev, fn, opt));
+};
+const mq = (q) => (window.matchMedia ? window.matchMedia(q) : null);
+const hit = (m) => !!m && m.matches;
+const reduce = hit(mq('(prefers-reduced-motion: reduce)'));
+const fine = hit(mq('(hover: hover) and (pointer: fine)'));
+const narrowQ = mq('(max-width: 939px)');
+const applyNarrow = () => {
+if (!this.gone) this.setState({ narrow: hit(narrowQ) });
+};
+applyNarrow();
+if (narrowQ && narrowQ.addEventListener) {
+narrowQ.addEventListener('change', applyNarrow);
+offs.push(() => narrowQ.removeEventListener('change', applyNarrow));
+}
+let armed = false;
+let ticking = false;
+const update = () => {
+ticking = false;
+const header = document.querySelector('.ug-header');
+const r = root.getBoundingClientRect();
+const vh = window.innerHeight || 1;
+const scrolls = r.height > vh + 8;
+const y = scrolls ? Math.max(0, -r.top) : 0;
+const total = Math.max(1, r.height - vh);
+root.style.setProperty('--sp', scrolls ? Math.min(1, y / total).toFixed(4) : '0');
+if (header) header.classList.toggle('is-scrolled', y > 8);
+if (reduce) return;
+if (armed) {
+const edge = scrolls ? vh - 40 : vh;
+const els = root.querySelectorAll('.ug-rv:not(.is-in), .ug-io:not(.is-in)');
+for (let i = 0; i < els.length; i += 1) {
+const b = els[i].getBoundingClientRect();
+if (b.top < edge && b.height > 0) els[i].classList.add('is-in');
+}
+}
+const layers = root.querySelectorAll('.ug-px');
+for (let i = 0; i < layers.length; i += 1) {
+const el = layers[i];
+let off = 0;
+if (scrolls && el.parentElement) {
+const b = el.parentElement.getBoundingClientRect();
+off = Math.max(-60, Math.min(60, (b.top + b.height / 2 - vh / 2) * -0.08));
+}
+el.style.setProperty('--py', off.toFixed(1) + 'px');
+}
+};
+const queue = () => {
+if (ticking) return;
+ticking = true;
+window.requestAnimationFrame(update);
+};
+on(window, 'scroll', queue, { passive: true });
+on(document, 'scroll', queue, true);
+on(window, 'resize', queue, false);
+update();
+if (!reduce) {
+const arm = () => {
+armed = true;
+update();
+};
+root.classList.add('js');
+window.requestAnimationFrame(() => window.requestAnimationFrame(arm));
+[300, 700, 1400, 2600].forEach((ms) => window.setTimeout(arm, ms));
+if ('MutationObserver' in window) {
+const mo = new MutationObserver(queue);
+mo.observe(root, { childList: true, subtree: true });
+offs.push(() => mo.disconnect());
+}
+}
+if (fine && !reduce) {
+let lastCard = null;
+let lastBtn = null;
+const clear = (el, names) => {
+if (el) names.forEach((n) => el.style.removeProperty(n));
+};
+const onMove = (e) => {
+const t = e.target && e.target.closest ? e.target : null;
+const hero = root.querySelector('.ug-hero');
+if (hero) {
+const r = hero.getBoundingClientRect();
+if (e.clientY >= r.top && e.clientY <= r.bottom) {
+hero.style.setProperty('--mx', (((e.clientX - r.left) / r.width - 0.5) * 2).toFixed(3));
+hero.style.setProperty('--my', (((e.clientY - r.top) / r.height - 0.5) * 2).toFixed(3));
+hero.style.setProperty('--gx', (e.clientX - r.left).toFixed(0) + 'px');
+hero.style.setProperty('--gy', (e.clientY - r.top).toFixed(0) + 'px');
+}
+}
+const card = t ? t.closest('.ug-card') : null;
+if (card !== lastCard) clear(lastCard, ['--rx', '--ry']);
+if (card) {
+const r = card.getBoundingClientRect();
+const px = (e.clientX - r.left) / r.width;
+const py = (e.clientY - r.top) / r.height;
+card.style.setProperty('--cx', (px * 100).toFixed(1) + '%');
+card.style.setProperty('--cy', (py * 100).toFixed(1) + '%');
+card.style.setProperty('--ry', ((0.5 - px) * 5).toFixed(2) + 'deg');
+card.style.setProperty('--rx', ((py - 0.5) * 5).toFixed(2) + 'deg');
+}
+lastCard = card;
+const btn = t ? t.closest('.ug-mag') : null;
+if (btn !== lastBtn) clear(lastBtn, ['--bx', '--by']);
+if (btn) {
+const r = btn.getBoundingClientRect();
+btn.style.setProperty('--bx', (((e.clientX - r.left) / r.width - 0.5) * 8).toFixed(1) + 'px');
+btn.style.setProperty('--by', (((e.clientY - r.top) / r.height - 0.5) * 6).toFixed(1) + 'px');
+}
+lastBtn = btn;
+};
+on(document, 'pointermove', onMove, { passive: true });
+}
+}
+renderVals() {
+const s = this.state || { };
+const forced = this.props.compact === true || this.props.compact === 'true';
+const compact = forced || !!s.narrow;
+const cur = String(this.props.current ?? '');
+const mk = (id, label, href) => ({ label: label, href: href, color: cur === id ? '#14161F' : '#5B6170', weight: cur === id ? '600' : '500' });
+return {
+wide: !compact,
+compact: compact,
+megaOpen: !!s.mega && !compact,
+menuOpen: !!s.menu && compact,
+servicesColor: cur === 'services' ? '#14161F' : '#5B6170',
+servicesWeight: cur === 'services' ? '600' : '500',
+openMega: () => this.setState({ mega: true }),
+closeMega: () => this.setState({ mega: false }),
+toggleMega: () => this.setState({ mega: !(this.state || { }).mega }),
+toggleMenu: () => this.setState({ menu: !(this.state || { }).menu }),
+links: [
+mk('pricing', 'Pricing', 'Pricing.dc.html'),
+mk('industries', 'Industries', 'Industries.dc.html'),
+mk('resources', 'Resources', 'Resources.dc.html'),
+mk('about', 'About', 'About.dc.html'),
+mk('contact', 'Contact', 'Contact.dc.html')
+],
+services: [
+{ name: 'Managed Compliance', line: 'Help meeting SOC 2, HIPAA, PCI-DSS and FTC Safeguards rules.', href: 'Service-Managed-Compliance.dc.html' },
+{ name: 'Managed Cybersecurity', line: 'We watch for threats and stop them before they spread.', href: 'Service-Managed-Cybersecurity.dc.html' },
+{ name: 'Managed IT', line: 'We look after your computers, network and help desk.', href: 'Service-Managed-IT.dc.html' },
+{ name: 'Secure Cloud Setup', line: 'Build and protect your AWS, Azure or Google Cloud safely.', href: 'Service-Secure-Cloud.dc.html' },
+{ name: 'Hardware Lifecycle (Depot)', line: 'We buy, set up, repair and retire your devices for you.', href: 'Service-Hardware-Lifecycle.dc.html' },
+{ name: 'SOC 2 Security', line: 'Get SOC 2-ready so big clients say yes faster.', href: 'Service-SOC-2.dc.html' },
+{ name: 'HIPAA Security', line: 'Protect patient data and pass audits without stressing your team.', href: 'Service-HIPAA.dc.html' },
+{ name: 'FTC Safeguards Rule', line: 'Protect customer data and stay compliant.', href: 'Service-FTC-Safeguards.dc.html' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

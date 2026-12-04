@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Frequently Asked Questions | UPDATESGO Network</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FAF8F5;-webkit-font-smoothing:antialiased}
+a{color:#4F46E5}a:hover{color:#3730A3}
+.ug :focus-visible{outline:2px solid #4F46E5;outline-offset:3px}
+.ug h1,.ug h2,.ug h3{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#14161F;text-wrap:balance}
+.ug p,.ug ul,.ug ol,.ug figure,.ug blockquote,.ug dl,.ug dd{margin:0}
+.ug ul,.ug ol{padding:0;list-style:none}
+.ug summary{list-style:none;cursor:pointer}
+.ug summary::-webkit-details-marker{display:none}
+.ug-gt{background:linear-gradient(90deg,#6366F1,#A78BFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+</style>
+</helmet>
+<div class="ug" style="position: relative; min-height: 100vh; padding-top: 76px; overflow-x: clip; background: #FAF8F5; color: #14161F; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.6">
+<dc-import name="Header" current="faq" hint-size="100%,76px"></dc-import>
+<main>
+
+<section>
+<div style="max-width: 864px; margin: 0 auto; padding: 20px clamp(20px, 4vw, 32px) clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: clamp(20px, 2.2vw, 32px)">
+<nav aria-label="Breadcrumb">
+<ol style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; color: #5B6170">
+<li><a href="Main.dc.html" style="color: #5B6170">Home</a></li>
+<li aria-hidden="true">/</li>
+<li aria-current="page" style="color: #14161F">FAQ</li>
+</ol>
+</nav>
+<div class="ug-rv" style="display: flex; flex-direction: column; gap: 16px">
+<h1 style="font-weight: 800; font-size: clamp(34px, 3.8vw, 56px); line-height: 1.06; letter-spacing: -0.035em">Questions, answered plainly</h1>
+<p style="max-width: 620px; font-size: clamp(17px, 1.25vw, 18px); color: #5B6170">If yours is not here, call +1 810 584 0286 or email support@updatesgo.com.</p>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 0 clamp(40px, 5vw, 72px)">
+<div style="max-width: 864px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(28px, 3.4vw, 48px)">
+<sc-for list="{{ groups }}" as="g" hint-placeholder-count="3">
+<div class="ug-rv" style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="font-weight: 700; font-size: clamp(22px, 2vw, 28px); line-height: 1.2; letter-spacing: -0.02em">{{ g.title }}</h2>
+<div style="background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 4px clamp(20px, 2.2vw, 32px); box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
+<sc-for list="{{ g.items }}" as="item" hint-placeholder-count="4">
+<details style="border-top: {{ item.rule }}">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding: 20px 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: clamp(17px, 1.25vw, 18px); font-weight: 600; line-height: 1.4; color: #14161F"><span>{{ item.q }}</span><svg class="ug-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; color: #5B6170"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p class="ug-ans" style="padding: 0 36px 24px 0; color: #5B6170">{{ item.a }}</p>
+</details>
+</sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="padding: clamp(16px, 2vw, 28px) 0 clamp(56px, 6.2vw, 88px)">
+<div style="max-width: 1264px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px)">
+<div class="ug-rv" style="position: relative">
+<div class="ug-px" aria-hidden="true" style="position: absolute; left: 6%; right: 6%; top: 18%; bottom: -8%; border-radius: 48px; background: linear-gradient(90deg, #6366F1, #A78BFA 38%, #FBC2A8 72%, #7DD3FC); filter: blur(46px); opacity: 0.42"></div>
+<div style="position: relative; background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 28px; padding: clamp(36px, 4.4vw, 64px) clamp(24px, 4vw, 56px); display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+<h2 style="max-width: 720px; font-weight: 700; font-size: clamp(26px, 2.8vw, 40px); line-height: 1.15; letter-spacing: -0.03em">Still have a question?</h2>
+<p style="max-width: 560px; color: #5B6170">Ask us directly. You'll get a straight answer from a real person.</p>
+<a class="ug-primary ug-mag" href="Contact.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 28px; background: linear-gradient(100deg, #4F46E5, #6D4AF0 55%, #7C3AED); border-radius: 999px; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 12px 28px -14px rgba(79,70,229,0.65)">Ask a question</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,700px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+renderVals() {
+const DATA = /*JSON:faq*/ [
+{
+"title": "The basics",
+"items": [
+{"q": "Do I really need cybersecurity if my business is small?", "a": "Yes. Attackers often go after small businesses because they expect them to be less protected. Getting a few basics right makes you a much harder target."},
+{"q": "What does UPDATESGO Network do?", "a": "We protect small and mid-sized US businesses from hackers and IT problems. That covers managed cybersecurity, managed IT, cloud security, device management and help meeting rules such as SOC 2, HIPAA and the FTC Safeguards Rule."},
+{"q": "Who is behind UPDATESGO Network?", "a": "UPDATESGO Network is a service of UPDATESGO LLC, a US company based at 4243 Doral Drive, Muskegon, Michigan. Our sister brand, updatesgo.com, offers IT consulting and digital marketing."},
+{"q": "Do you work with businesses outside Michigan?", "a": "Yes. We work remotely with businesses across the United States. On-site visits are available in [ONSITE AREA]."}
+]
+},
+{
+"title": "Services and pricing",
+"items": [
+{"q": "How much does it cost?", "a": "One-time assessments have set prices: $2,500 for a Web Penetration Test and $6,500 for a Ransomware & Resiliency Assessment. Ongoing plans are quoted for your business, so you only pay for what you need."},
+{"q": "What is the difference between Fully Managed, Security Managed and Co-Managed?", "a": "Fully Managed means we run all your IT and security. Security Managed means we handle security while your own IT team does the rest. Co-Managed means we share the work with your in-house IT."},
+{"q": "Do I have to sign a long contract?", "a": "One-time assessments, ad-hoc support and one-off projects need no ongoing contract. Plan terms are set out in your quote: [CONTRACT TERMS]."},
+{"q": "Can you work with Microsoft 365, Google Workspace or AWS?", "a": "Yes, all three. We also work with most of the everyday tools small businesses use for email, files and websites."}
+]
+},
+{
+"title": "Working with us",
+"items": [
+{"q": "What does a free security check involve?", "a": "We look at your computers, accounts, backups and website. Then we tell you, in plain English, what is fine and what needs fixing. You decide what happens next."},
+{"q": "Will this slow down my computers or website?", "a": "It should not. We pick lightweight tools and schedule heavier jobs, like scans and updates, outside your busy hours."},
+{"q": "How quickly can you help if something goes wrong?", "a": "Call +1 810 584 0286 or send us a message. We aim to reply within [RESPONSE TIME]."},
+{"q": "What is your refund policy?", "a": "It is set out in full on our Refund Policy page. In short: [REFUND SUMMARY]."}
+]
+}
+] /*END:faq*/;
+return {
+groups: DATA.map((g) => ({ title: g.title, items: g.items.map((f, i) => ({ q: f.q, a: f.a, rule: i === 0 ? '0' : '1px solid #ECE8E1' })) }))
+};
+}
+}
+</script>
+</body>
+</html>
