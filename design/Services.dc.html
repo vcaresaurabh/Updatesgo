@@ -37,7 +37,7 @@ a{color:#4F46E5}a:hover{color:#3730A3}
 </nav>
 <div class="ug-rv" style="display: flex; flex-direction: column; gap: 16px">
 <h1 style="max-width: 820px; font-weight: 800; font-size: clamp(34px, 3.8vw, 56px); line-height: 1.06; letter-spacing: -0.035em">Services that keep your business safe and running</h1>
-<p style="max-width: 620px; font-size: clamp(17px, 1.25vw, 18px); color: #5B6170">Eight ongoing services and three one-time checks. Take one, or let us look after everything.</p>
+<p style="max-width: 620px; font-size: clamp(17px, 1.25vw, 18px); color: #5B6170">Eight ongoing services and four one-time options. Take one, or let us look after everything.</p>
 </div>
 </div>
 </section>
@@ -94,6 +94,7 @@ renderVals() {
 const s = this.state || { };
 const cur = s.cat || 'All';
 const I = {
+tool: 'M14.5 6.5a4 4 0 0 0-5.2 5.2L4 17l3 3 5.3-5.3a4 4 0 0 0 5.2-5.2l-2.5 2.5-2.5-2.5 2-3z',
 clip: 'M9 4h6v3H9zM7 5.5H6a1 1 0 0 0-1 1V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6.5a1 1 0 0 0-1-1h-1M9 13.5l2 2 4-4',
 shield: 'M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3zM9 12l2 2 4-4',
 monitor: 'M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8 20h8M12 16v4',
@@ -110,6 +111,7 @@ const all = [
 { cat: 'Compliance', name: 'Managed Compliance', line: 'Help meeting SOC 2, HIPAA, PCI-DSS and FTC Safeguards rules.', tags: '#Compliance #SOC2 #HIPAA', price: 'Custom quote', href: 'Service-Managed-Compliance.dc.html', icon: I.clip },
 { cat: 'Security', name: 'Managed Cybersecurity', line: 'We watch for threats and stop them before they spread.', tags: '#Security #Ransomware #MFA', price: 'Custom quote', href: 'Service-Managed-Cybersecurity.dc.html', icon: I.shield },
 { cat: 'IT', name: 'Managed IT', line: 'We look after your computers, network and help desk.', tags: '#IT #Backup', price: 'Custom quote', href: 'Service-Managed-IT.dc.html', icon: I.monitor },
+{ cat: 'IT', name: 'Computer and Printer Fix', line: 'One-time tune-up, virus removal and printer setup for $199.', tags: '#OneTime #Printer', price: '$199 one-time', href: 'Service-Computer-Printer-Fix.dc.html', icon: I.tool },
 { cat: 'Cloud', name: 'Secure Cloud Setup', line: 'Build and protect your AWS, Azure or Google Cloud safely.', tags: '#CloudSecurity #Backup', price: 'Custom quote', href: 'Service-Secure-Cloud.dc.html', icon: I.cloud },
 { cat: 'IT', name: 'Hardware Lifecycle (Depot)', line: 'We buy, set up, repair and retire your devices for you.', tags: '#IT #SmallBusiness', price: 'Custom quote', href: 'Service-Hardware-Lifecycle.dc.html', icon: I.box },
 { cat: 'Compliance', name: 'SOC 2 Security', line: 'Get SOC 2-ready so big clients say yes faster.', tags: '#SOC2 #Compliance', price: 'Custom quote', href: 'Service-SOC-2.dc.html', icon: I.seal },

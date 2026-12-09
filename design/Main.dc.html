@@ -217,7 +217,7 @@ Call +1 810 584 0286</a>
 <div class="ug-rv" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px">
 <div style="display: flex; flex-direction: column; gap: 14px">
 <h2 style="font-weight: 700; font-size: clamp(30px, 3.2vw, 46px); line-height: 1.1; letter-spacing: -0.03em">What we do</h2>
-<p style="max-width: 560px; font-size: clamp(17px, 1.25vw, 18px); color: #5B6170">Eight services. Take one, or let us look after everything.</p>
+<p style="max-width: 560px; font-size: clamp(17px, 1.25vw, 18px); color: #5B6170">Nine services. Take one, or let us look after everything.</p>
 </div>
 <a href="Services.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; color: #4F46E5; text-decoration: none">See all services</a>
 </div>
@@ -572,6 +572,7 @@ const cls = [];
 if (compact) cls.push('is-compact');
 if (part === '1' || part === '2' || part === '3') cls.push('part-' + part);
 const I = {
+tool: 'M14.5 6.5a4 4 0 0 0-5.2 5.2L4 17l3 3 5.3-5.3a4 4 0 0 0 5.2-5.2l-2.5 2.5-2.5-2.5 2-3z',
 clip: 'M9 4h6v3H9zM7 5.5H6a1 1 0 0 0-1 1V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6.5a1 1 0 0 0-1-1h-1M9 13.5l2 2 4-4',
 shield: 'M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3zM9 12l2 2 4-4',
 monitor: 'M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8 20h8M12 16v4',
@@ -608,6 +609,7 @@ services: [
 { name: 'Managed Compliance', line: 'Help meeting SOC 2, HIPAA, PCI-DSS and FTC Safeguards rules.', href: 'Service-Managed-Compliance.dc.html', icon: I.clip },
 { name: 'Managed Cybersecurity', line: 'We watch for threats and stop them before they spread.', href: 'Service-Managed-Cybersecurity.dc.html', icon: I.shield },
 { name: 'Managed IT', line: 'We look after your computers, network and help desk.', href: 'Service-Managed-IT.dc.html', icon: I.monitor },
+{ name: 'Computer and Printer Fix', line: 'One-time tune-up, virus removal and printer setup for $199.', href: 'Service-Computer-Printer-Fix.dc.html', icon: I.tool },
 { name: 'Secure Cloud Setup', line: 'Build and protect your AWS, Azure or Google Cloud safely.', href: 'Service-Secure-Cloud.dc.html', icon: I.cloud },
 { name: 'Hardware Lifecycle (Depot)', line: 'We buy, set up, repair and retire your devices for you.', href: 'Service-Hardware-Lifecycle.dc.html', icon: I.box },
 { name: 'SOC 2 Security', line: 'Get SOC 2-ready so big clients say yes faster.', href: 'Service-SOC-2.dc.html', icon: I.seal },

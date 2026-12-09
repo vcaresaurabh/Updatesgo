@@ -224,7 +224,7 @@ a{color:#4F46E5}a:hover{color:#3730A3}
 <dc-import name="Footer" hint-size="100%,700px"></dc-import>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"slug":{"editor":"enum","options":["managed-compliance","managed-cybersecurity","managed-it","secure-cloud","hardware-lifecycle","soc-2","hipaa","ftc-safeguards"],"default":"managed-compliance"},"$preview":{"width":1440,"height":4800}}'>
+<script type="text/x-dc" data-dc-script data-props='{"slug":{"editor":"enum","options":["managed-compliance","managed-cybersecurity","managed-it","secure-cloud","hardware-lifecycle","soc-2","hipaa","ftc-safeguards","computer-printer-fix"],"default":"managed-compliance"},"$preview":{"width":1440,"height":4800}}'>
 class Component extends DCLogic {
 renderVals() {
 const I = {
@@ -264,7 +264,8 @@ const FILES = {
 'hardware-lifecycle': 'Service-Hardware-Lifecycle.dc.html',
 'soc-2': 'Service-SOC-2.dc.html',
 'hipaa': 'Service-HIPAA.dc.html',
-'ftc-safeguards': 'Service-FTC-Safeguards.dc.html'
+'ftc-safeguards': 'Service-FTC-Safeguards.dc.html',
+'computer-printer-fix': 'Service-Computer-Printer-Fix.dc.html'
 };
 const DATA = /*JSON:services*/ [
 {
@@ -590,6 +591,124 @@ const DATA = /*JSON:services*/ [
 {"q": "Is this a one-time project?", "a": "No. The rule expects ongoing assessment, testing and training, so we stay involved after the initial setup."}
 ],
 "related": ["managed-compliance", "managed-cybersecurity", "hipaa"]
+},
+{
+"slug": "computer-printer-fix",
+"name": "Computer and Printer Fix",
+"cat": "IT",
+"icon": "tool",
+"line": "One-time tune-up, virus removal and printer setup for $199.",
+"h1": "Computer and Printer Fix: working again for $199",
+"promise": "One fixed fee and one visit to get your computer and printer working properly again.",
+"summary": "What is the Computer and Printer Fix? A one-time service from UPDATESGO Network for home users and small offices whose computer or printer has slowed down, picked up a virus or stopped working. It costs $199 and includes a computer tune-up, virus and malware removal, printer driver installation, setup on your phones and tablets, and a router and Wi-Fi check. Most jobs take one to two hours.",
+"tags": [
+"#OneTime",
+"#Printer",
+"#Virus"
+],
+"for": "Home users and small offices with a slow computer, a virus or a printer that will not work",
+"includes": "Tune-up, malware removal, printer setup, device setup, Wi-Fi check",
+"price": "$199 one-time",
+"who": [
+"Your computer is slow, crashes or shows pop-ups you cannot clear.",
+"Your printer is offline, will not print or needs a new driver.",
+"You bought a new phone or tablet and want it set up properly."
+],
+"problem": "A slow computer, a stream of pop-ups or a printer that refuses to print can cost hours of frustration. Random fixes found online often make things worse, and a virus can spread to other devices on your Wi-Fi. One clear visit usually sorts out the problem.",
+"day": "We start by checking your computer for malware and clearing out what slows it down. We then install the right printer driver, connect the printer and print a test page. We set up your phone or tablet alongside the computer, and we check your router and Wi-Fi so your devices stay connected. At the end we walk you through what we did and what to do if the problem comes back.",
+"what": [
+{
+"t": "Computer tune-up and cleanup",
+"d": "We remove clutter and unneeded programs that slow the machine down.",
+"i": "refresh"
+},
+{
+"t": "Virus and malware removal",
+"d": "We find and remove malicious software, then check that it is gone.",
+"i": "shield"
+},
+{
+"t": "Printer driver installation",
+"d": "We install the correct driver so your printer works with your computer.",
+"i": "file"
+},
+{
+"t": "Phone and tablet setup",
+"d": "We set up your phones and tablets alongside your computer.",
+"i": "monitor"
+},
+{
+"t": "Router and Wi-Fi check",
+"d": "We make sure your network works and your devices can reach it.",
+"i": "net"
+},
+{
+"t": "One to two hour turnaround",
+"d": "Most jobs are finished within one to two hours.",
+"i": "bolt"
+}
+],
+"get": [
+"A cleaner, faster computer",
+"A printer that prints from your computer",
+"Your phone or tablet set up and connected",
+"A clear note of what we changed"
+],
+"steps": [
+{
+"t": "Book",
+"d": "Contact us and tell us what is going wrong."
+},
+{
+"t": "Fix",
+"d": "We tune up your computer, remove threats and set up your printer and devices."
+},
+{
+"t": "Check",
+"d": "We test everything with you and explain what we did."
+}
+],
+"terms": [
+{
+"t": "Malware",
+"d": "Software built to harm your device or steal your information."
+},
+{
+"t": "Driver",
+"d": "Software that lets your computer talk to a printer."
+},
+{
+"t": "Tune-up",
+"d": "Clearing out clutter and background programs that slow a computer."
+}
+],
+"faqs": [
+{
+"q": "What does the $199 cover?",
+"a": "The $199 covers a one-time computer tune-up and cleanup, virus and malware removal, printer driver installation, setup on your computer plus phones and tablets, and a router and Wi-Fi check."
+},
+{
+"q": "Is it remote?",
+"a": "[CONFIRM: remote, on-site or both]. We will tell you how the visit works when you book."
+},
+{
+"q": "What if I need extra work?",
+"a": "We tell you before starting any extra work. You approve any additional cost first, and we quote it separately."
+},
+{
+"q": "Do you need my passwords?",
+"a": "We do not ask you to share your passwords. If a step needs a password, you type it in yourself."
+},
+{
+"q": "How long does it take?",
+"a": "Most jobs take one to two hours from start to finish."
+}
+],
+"related": [
+"managed-it",
+"managed-cybersecurity",
+"hardware-lifecycle"
+]
 }
 ] /*END:services*/;
 const slug = String(this.props.slug ?? 'managed-compliance');
