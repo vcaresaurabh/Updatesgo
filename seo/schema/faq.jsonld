@@ -98,6 +98,14 @@
         "@type": "Answer",
         "text": "It is set out in full on our Refund Policy page. In short: [REFUND SUMMARY]."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "How can we pay safely if we have malware or a network infection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Do not type card details on a device that may be infected. There are two secure ways to pay instead: transfer the funds online directly from your bank account to ours, using a device you know is clean, or write a check payable to UPDATESGO LLC and mail it to the registered mailing address provided by your support executive."
+      }
     }
   ]
 }

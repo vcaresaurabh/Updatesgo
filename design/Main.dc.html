@@ -491,7 +491,7 @@ Call +1 810 584 0286</a>
 <a href="FAQ.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; color: #4F46E5; text-decoration: none">See all questions</a>
 </div>
 <div class="ug-rv ug-s1" style="background: #FFFFFF; border: 1px solid #ECE8E1; border-radius: 24px; padding: 4px clamp(20px, 2.2vw, 32px); box-shadow: 0 1px 2px rgba(20,22,31,0.03), 0 16px 36px -24px rgba(20,22,31,0.14)">
-<sc-for list="{{ faqs }}" as="item" hint-placeholder-count="6">
+<sc-for list="{{ faqs }}" as="item" hint-placeholder-count="7">
 <details style="border-top: {{ item.rule }}">
 <summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding: 20px 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: clamp(17px, 1.25vw, 18px); font-weight: 600; line-height: 1.4; color: #14161F"><span>{{ item.q }}</span><svg class="ug-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; color: #5B6170"><path d="M6 9l6 6 6-6"></path></svg></summary>
 <p class="ug-ans" style="padding: 0 36px 24px 0; color: #5B6170">{{ item.a }}</p>
@@ -596,7 +596,8 @@ const faqs = [
 { q: 'How much does it cost?', a: 'One-time assessments have set prices: $2,500 for a Web Penetration Test and $6,500 for a Ransomware & Resiliency Assessment. Ongoing plans are quoted for your business, so you only pay for what you need.' },
 { q: 'Will this slow down my computers or website?', a: 'It should not. We pick lightweight tools and schedule heavier jobs, like scans and updates, outside your busy hours.' },
 { q: 'Can you work with Microsoft 365, Google Workspace or AWS?', a: 'Yes, all three. We also work with most of the everyday tools small businesses use for email, files and websites.' },
-{ q: 'How quickly can you help if something goes wrong?', a: 'Call +1 810 584 0286 or send us a message. We aim to reply within [RESPONSE TIME].' }
+{ q: 'How quickly can you help if something goes wrong?', a: 'Call +1 810 584 0286 or send us a message. We aim to reply within [RESPONSE TIME].' },
+{ q: 'How can we pay safely if we have malware or a network infection?', a: 'Do not type card details on a device that may be infected. There are two secure ways to pay instead: transfer the funds online directly from your bank account to ours, using a device you know is clean, or write a check payable to UPDATESGO LLC and mail it to the registered mailing address provided by your support executive.' }
 ];
 return {
 mode: cls.join(' '),
