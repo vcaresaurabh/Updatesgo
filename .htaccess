@@ -1,0 +1,69 @@
+# updatesgo.network - web server rules for Hostinger Git deployment.
+#
+# Hostinger's Git deploy clones this whole repository into public_html.
+# The built site lives in public/, so these rules make public/ act as the
+# web root. Everything else in the repository (.git, design/, seo/, src/,
+# build scripts) is never served.
+#
+# Keep this file at the repository root. build.js deletes and rebuilds
+# public/, so a file placed inside public/ would be lost on the next build.
+#
+# HTTPS is forced here. Leave hPanel's "Force HTTPS" toggle off, so hPanel
+# does not edit this tracked file (that would block the next Git pull).
+
+Options -Indexes
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# 1. Let's Encrypt domain checks (SSL issue and renewal) and other
+#    /.well-known/ files: serve them from public_html as-is, no redirects.
+RewriteRule ^\.well-known/ - [L]
+
+# 2. www.updatesgo.network -> https://updatesgo.network (one hop).
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+# 3. Force HTTPS. The X-Forwarded-Proto check stops a redirect loop when
+#    a proxy or CDN in front of the server has already handled HTTPS.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# 4. Someone typed /public/... in the address bar: send them to the clean URL.
+#    THE_REQUEST is the original request line, so this never fires for the
+#    internal mapping done in rule 7.
+RewriteCond %{THE_REQUEST} ^\S+\s/+public(?:[/?\s]|$)
+RewriteRule ^public/?(.*)$ /$1 [R=301,L]
+
+# 5. A folder asked for without its trailing slash (/services/hipaa):
+#    redirect to /services/hipaa/ so the address bar never shows /public/.
+RewriteCond %{DOCUMENT_ROOT}/public/$1 -d
+RewriteRule ^(.+[^/])$ /$1/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^public/(.+[^/])$ /$1/ [R=301,L]
+
+# 6. Already mapped into public/: stop here.
+RewriteRule ^public/ - [L]
+
+# 7. Map every request into public/.
+RewriteRule ^(.*)$ public/$1 [L]
+
+# Defence in depth: never serve the Git folder, even if rewriting is off.
+RedirectMatch 404 (?i)/\.git(/|$)
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# Browser caching for images only. site.css and site.js have no version in
+# their URLs, so they keep the server default to show updates right away.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>

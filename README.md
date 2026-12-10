@@ -4,11 +4,17 @@ Static website for UPDATESGO Network (a service of UPDATESGO LLC). Plain HTML, C
 
 ## Deploy
 
-Upload the contents of `public/` to the web root of updatesgo.network (for example `public_html/`):
+The live site is on Hostinger, deployed with hPanel's Git option from the `main` branch. Hostinger clones the whole repository into `public_html`, and the root `.htaccess` makes `public/` act as the web root:
 
-    rsync -avz --delete public/ USER@HOST:/path/to/public_html/
+- Every request is served from `public/`. Nothing else in the repository (`.git`, `design/`, `seo/`, `src/`, build scripts) can be fetched.
+- `http://` and `www.` redirect to `https://updatesgo.network`. Leave hPanel's "Force HTTPS" toggle off, so hPanel never edits the tracked `.htaccess` (a local edit there would block the next Git pull).
+- `/.well-known/` is exempt from all rules, so Let's Encrypt can issue and renew the SSL certificate.
 
-Any static host works (Apache, Nginx, LiteSpeed). Pages are folders with an `index.html`, so URLs look like `/services/hipaa/`.
+To publish a change: run `npm run build`, commit `public/` together with your edits, push to `main`, then click Deploy in hPanel (or turn on auto-deployment there).
+
+First-time setup: `public_html` must be empty before the first Git deploy.
+
+Other hosts: upload the contents of `public/` to the web root instead (for example `rsync -avz public/ USER@HOST:/path/to/public_html/`). Pages are folders with an `index.html`, so URLs look like `/services/hipaa/`.
 
 ## Layout
 
