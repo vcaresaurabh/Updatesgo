@@ -8,8 +8,9 @@
 # Keep this file at the repository root. build.js deletes and rebuilds
 # public/, so a file placed inside public/ would be lost on the next build.
 #
-# HTTPS is forced here. Leave hPanel's "Force HTTPS" toggle off, so hPanel
-# does not edit this tracked file (that would block the next Git pull).
+# HTTPS is forced here too. hPanel's "Force HTTPS" toggle (on by default once
+# SSL is installed) can stay on: it redirects at the platform level before
+# these rules and does not edit this file.
 
 Options -Indexes
 DirectoryIndex index.html
@@ -33,15 +34,17 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 # 4. Someone typed /public/... in the address bar: send them to the clean URL.
 #    THE_REQUEST is the original request line, so this never fires for the
 #    internal mapping done in rule 7.
+#    Redirect targets are absolute https:// URLs so a CDN that reaches this
+#    server over plain HTTP never gets an http:// Location back.
 RewriteCond %{THE_REQUEST} ^\S+\s/+public(?:[/?\s]|$)
-RewriteRule ^public/?(.*)$ /$1 [R=301,L]
+RewriteRule ^public/?(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
 
 # 5. A folder asked for without its trailing slash (/services/hipaa):
 #    redirect to /services/hipaa/ so the address bar never shows /public/.
 RewriteCond %{DOCUMENT_ROOT}/public/$1 -d
-RewriteRule ^(.+[^/])$ /$1/ [R=301,L]
+RewriteRule ^(.+[^/])$ https://%{HTTP_HOST}/$1/ [R=301,L]
 RewriteCond %{REQUEST_FILENAME} -d
-RewriteRule ^public/(.+[^/])$ /$1/ [R=301,L]
+RewriteRule ^public/(.+[^/])$ https://%{HTTP_HOST}/$1/ [R=301,L]
 
 # 6. Already mapped into public/: stop here.
 RewriteRule ^public/ - [L]
@@ -59,8 +62,10 @@ RedirectMatch 404 (?i)/\.git(/|$)
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 </IfModule>
 
-# Browser caching for images only. site.css and site.js have no version in
-# their URLs, so they keep the server default to show updates right away.
+# Browser caching for images. site.css and site.js carry a content hash in
+# their URLs (?v=...), so each change gets a new URL past browser and CDN
+# caches. If a photo is replaced under the same file name, flush the CDN
+# cache in hPanel (Performance > CDN).
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType image/jpeg "access plus 30 days"

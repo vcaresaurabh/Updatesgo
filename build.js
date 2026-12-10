@@ -14,6 +14,8 @@ const SEO = path.join(ROOT, 'seo');
 const OUT = path.join(ROOT, 'public');
 const ORIGIN = 'https://updatesgo.network';
 const FONTS = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap';
+// Stand-ins for the asset versions; the run step swaps in content hashes once site.css is built.
+const ASSET_V = { css: '__CSS_VERSION__', js: '__JS_VERSION__' };
 
 const read = (p) => fs.readFileSync(p, 'utf8');
 const write = (p, s) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };
@@ -241,12 +243,12 @@ function page(p) {
     '<link rel="preconnect" href="https://fonts.googleapis.com">',
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
     '<link rel="stylesheet" href="' + FONTS.replace(/&/g, '&amp;') + '">',
-    '<link rel="stylesheet" href="/assets/site.css">',
+    '<link rel="stylesheet" href="/assets/site.css?v=' + ASSET_V.css + '">',
     schemaFor(p),
     '</head>',
     '<body>',
     body.trim(),
-    '<script src="/assets/site.js" defer></script>',
+    '<script src="/assets/site.js?v=' + ASSET_V.js + '" defer></script>',
     '</body>',
     '</html>',
     ''
@@ -269,16 +271,28 @@ module.exports = { load, renderNode };
 if (require.main !== module) return;
 /* ---------- run ---------- */
 fs.rmSync(OUT, { recursive: true, force: true });
-let count = 0;
+// Pages are rendered first (they decide which component CSS goes into site.css),
+// then written once the asset versions are known.
+const rendered = [];
 for (const p of PAGES) {
   const html = finish(page(p));
   if (/\{\{|\.dc\.html|<sc-|<dc-import|hint-/.test(html)) throw new Error('Unrendered template syntax in ' + p.path);
-  write(path.join(OUT, p.path === '/' ? '' : p.path, 'index.html'), html);
-  count += 1;
+  rendered.push([p, html]);
 }
 const order = ['Header', 'Main'].concat([...used].filter((n) => n !== 'Header' && n !== 'Main'));
-write(path.join(OUT, 'assets/site.css'), buildCss(order));
-fs.copyFileSync(path.join(ROOT, 'src/site.js'), path.join(OUT, 'assets/site.js'));
+const css = buildCss(order);
+const js = fs.readFileSync(path.join(ROOT, 'src/site.js'));
+// Content hashes in the asset URLs (site.css?v=...): browsers and the hosting CDN
+// fetch a fresh copy whenever the file changes, and keep caching it when it does not.
+const hash = (s) => require('crypto').createHash('sha256').update(s).digest('hex').slice(0, 10);
+const versions = { css: hash(css), js: hash(js) };
+for (const [p, html] of rendered) {
+  const out = html.split('?v=' + ASSET_V.css).join('?v=' + versions.css).split('?v=' + ASSET_V.js).join('?v=' + versions.js);
+  write(path.join(OUT, p.path === '/' ? '' : p.path, 'index.html'), out);
+}
+const count = rendered.length;
+write(path.join(OUT, 'assets/site.css'), css);
+fs.writeFileSync(path.join(OUT, 'assets/site.js'), js);
 for (const f of fs.readdirSync(path.join(ROOT, 'src/static'))) fs.cpSync(path.join(ROOT, 'src/static', f), path.join(OUT, f), { recursive: true });
 fs.cpSync(path.join(SRC, 'photos'), path.join(OUT, 'assets/photos'), { recursive: true });
 for (const f of ['robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt']) write(path.join(OUT, f), slash(read(path.join(SEO, 'site-root', f))));

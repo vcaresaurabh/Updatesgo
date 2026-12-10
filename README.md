@@ -7,7 +7,8 @@ Static website for UPDATESGO Network (a service of UPDATESGO LLC). Plain HTML, C
 The live site is on Hostinger, deployed with hPanel's Git option from the `main` branch. Hostinger clones the whole repository into `public_html`, and the root `.htaccess` makes `public/` act as the web root:
 
 - Every request is served from `public/`. Nothing else in the repository (`.git`, `design/`, `seo/`, `src/`, build scripts) can be fetched.
-- `http://` and `www.` redirect to `https://updatesgo.network`. Leave hPanel's "Force HTTPS" toggle off, so hPanel never edits the tracked `.htaccess` (a local edit there would block the next Git pull).
+- `http://` and `www.` redirect to `https://updatesgo.network`. hPanel's "Force HTTPS" toggle (on by default once SSL is installed) can stay on: it redirects before these rules and does not edit `.htaccess`.
+- `site.css` and `site.js` links carry a content hash (`?v=...`) added by `build.js`, so each change reaches visitors past Hostinger's CDN cache. If you replace a photo under the same file name, flush the CDN cache in hPanel (Performance > CDN).
 - `/.well-known/` is exempt from all rules, so Let's Encrypt can issue and renew the SSL certificate.
 
 To publish a change: run `npm run build`, commit `public/` together with your edits, push to `main`, then click Deploy in hPanel (or turn on auto-deployment there).
